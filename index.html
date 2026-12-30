@@ -96,16 +96,18 @@ footer{background:var(--k);color:#f4f1e4;font-size:15px;text-align:center}footer
 }
 /* orbitales-css */
 nav{position:relative;z-index:1}
-.top.home{--o:max(24px,150px - 9vw)}
+.top.home{--o:max(14px,150px - 9vw)}
 #hg{position:absolute;left:50%;top:-35.5vw;width:19.76vw;height:19.76vw;margin-left:-9.88vw;pointer-events:none}
-.top.home .in{min-height:max(calc(56.25vw + var(--o)),calc(37.5vw + var(--o) + 250px))}
+.top.home .in{min-height:max(calc(56.25vw + var(--o)),calc(37.5vw + var(--o) + 200px))}
 .hgl{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:0 18px;margin-top:22px;font-size:17px}.hgl>:first-child{flex-basis:100%}.hgl sub{font-size:.8em;line-height:0}
 .hgl button,.hgl a{min-height:44px;display:inline-flex;align-items:center;font:inherit;color:inherit;background:none;border:0;padding:0;cursor:pointer;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}.hgl button:hover,.hgl a:hover{text-decoration-thickness:3px}
 #hgp[data-p="0"]{background:var(--y);color:var(--k);font-weight:700;padding:0 14px;text-decoration:none}
-/* En pantallas anchas va junto a la cabeza, para que se vea sin bajar */
-@media(min-width:1180px){.hgl{position:absolute;left:calc(50% + 17vw);top:-32.6vw;width:12.5vw;margin:0;flex-direction:column;flex-wrap:nowrap;align-items:flex-start;text-align:left;font-size:clamp(15px,1vw,19px);line-height:1.35}.hgl>:first-child{flex-basis:auto;margin-bottom:4px}.hgl b{display:block;font-size:1.35em}}
+/* Una sola fila: el hueco reservado para el nombre queda fuera, a la izquierda, y nada salta al cambiar de orbital */
+@media(min-width:721px){.hgl{flex-wrap:nowrap;margin-top:6px}.hgl>:first-child{flex-basis:auto}.hgl b{display:inline-block;min-width:5.4em;text-align:right}
+/* Sube los filtros sobre la parte vacia de la portada, sin mover la pintura de los margenes */
+.top.home{z-index:0}#inicio>.in>*{pointer-events:auto}#inicio>.in{position:relative;pointer-events:none;top:calc(-1*var(--alza));margin-bottom:calc(-1*var(--alza));--alza:clamp(0px,10vw - 32px,230px)}}
 #hgp[data-p="1"] .ve,#hgp[data-p="0"] .pa{display:none}
-@media(max-width:720px){.top.home .in{min-height:0}.hero{position:relative;inset:auto}#hg{top:-1.28vw;width:42.64vw;height:42.64vw;margin-left:-21.32vw}}
+@media(max-width:720px){.top.home .in{min-height:0}.hero{position:relative;inset:auto;padding-bottom:16px}#hg{top:-1.28vw;width:42.64vw;height:42.64vw;margin-left:-21.32vw}}
 /* fin orbitales-css */
 </style>
 <style>
@@ -218,7 +220,7 @@ var(--c3) 50% calc(13160px - var(--s)/2)/var(--s) auto no-repeat}
 <p lang="en">Studies and findings in computing, chemistry, biochemistry and physics: what I measured, how to repeat it and what is still unknown.</p>
 <!-- orbitales -->
 <canvas id="hg" width="2" height="2" aria-hidden="true"></canvas>
-<div class="hgl"><span><span lang="es">Orbitales del mercurio (Hg): </span><span lang="en">Mercury (Hg) orbitals: </span><b id="hgn" translate="no">5d</b></span>
+<div class="hgl"><span><b id="hgn" translate="no">5d</b> <span lang="es">orbital del mercurio (Hg)</span><span lang="en">orbital of mercury (Hg)</span></span>
 <button id="hgp" type="button" data-p="1"><span class="pa"><span lang="es">Pausar</span><span lang="en">Pause</span></span><span class="ve"><span lang="es">▶ Animar</span><span lang="en">▶ Play</span></span></button>
 <a href="#orbitales"><span lang="es">Cómo se calcularon</span><span lang="en">How they were calculated</span></a></div>
 <!-- fin orbitales -->
