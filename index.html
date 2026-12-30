@@ -4,6 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>GodUniverse</title>
+<link rel="icon" href="favicon.ico" sizes="16x16 32x32 48x48">
+<link rel="icon" href="icono-192.png" type="image/png" sizes="192x192">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="manifest" href="sitio.webmanifest">
 <meta name="author" content="Bryan Cantero">
 <meta property="og:site_name" content="GodUniverse">
 <meta name="description" content="Estudios y hallazgos de computación, química, bioquímica y física, abiertos y con datos para repetirlos.">
@@ -146,6 +150,54 @@ main{--pie-h:130px;--fuera:-60px}
 footer{margin-top:130px}footer::before{height:180px;background-size:1080px 180px}
 }
 @media print{main::before,main::after,footer::before{display:none}body{background:none}}
+/* ===== Accidentes celestes. Va después de acuarela.css ===== */
+:root{--agujero:url(celestes/agujero.webp);--supernova:url(celestes/supernova.webp);--nebulosa:url(celestes/nebulosa.webp);--cometa:url(celestes/cometa.webp);--pulsar:url(celestes/pulsar.webp);--eclipse:url(celestes/eclipse.webp);--cumulo:url(celestes/cumulo.webp);--planetaria:url(celestes/planetaria.webp);--colision:url(celestes/colision.webp);--galaxia:url(celestes/galaxia.webp)}
+:root[data-theme=dark]{--agujero:url(celestes/agujero-oscuro.webp);--supernova:url(celestes/supernova-oscuro.webp);--nebulosa:url(celestes/nebulosa-oscuro.webp);--cometa:url(celestes/cometa-oscuro.webp);--pulsar:url(celestes/pulsar-oscuro.webp);--eclipse:url(celestes/eclipse-oscuro.webp);--cumulo:url(celestes/cumulo-oscuro.webp);--planetaria:url(celestes/planetaria-oscuro.webp);--colision:url(celestes/colision-oscuro.webp);--galaxia:url(celestes/galaxia-oscuro.webp)}
+/* Cada página tiene los suyos, en este orden de arriba abajo */
+#inicio{--c1:var(--agujero);--c2:var(--cometa);--c3:var(--supernova);--c4:var(--cumulo);--c5:none;--c6:none;--c7:none}
+#atomicas{--c1:var(--supernova);--c2:var(--pulsar);--c3:var(--agujero);--c4:var(--nebulosa);--c5:var(--cometa);--c6:var(--eclipse);--c7:var(--colision)}
+#amber{--c1:var(--pulsar);--c2:var(--cometa);--c3:var(--cumulo);--c4:var(--eclipse);--c5:var(--planetaria);--c6:var(--galaxia);--c7:var(--agujero)}
+#vina{--c1:var(--nebulosa);--c2:var(--planetaria);--c3:var(--cometa);--c4:var(--galaxia);--c5:var(--cumulo);--c6:var(--supernova);--c7:var(--eclipse)}
+#pme{--c1:var(--colision);--c2:var(--eclipse);--c3:var(--galaxia);--c4:var(--pulsar);--c5:var(--agujero);--c6:var(--cumulo);--c7:var(--nebulosa)}
+#publicado{--c1:var(--eclipse);--c2:var(--cumulo);--c3:var(--colision);--c4:var(--nebulosa);--c5:none;--c6:none;--c7:none}
+#licencia{--c1:var(--planetaria);--c2:var(--galaxia);--c3:none;--c4:none;--c5:none;--c6:none;--c7:none}
+#acerca{--c1:var(--cumulo);--c2:var(--nebulosa);--c3:var(--pulsar);--c4:var(--galaxia);--c5:none;--c6:none;--c7:none}
+/* La franja izquierda sube 410 px para dejar libre el primer hueco */
+main::before{background-position-y:-410px}
+.view{position:relative}
+@media screen and (min-width:1360px){
+.view::before,.view::after{content:"";position:absolute;z-index:-1;top:0;bottom:-120px;width:min(440px,var(--margen));--s:min(300px,var(--margen));pointer-events:none;-webkit-mask:linear-gradient(#000 calc(100% - 140px),transparent);mask:linear-gradient(#000 calc(100% - 140px),transparent)}
+.view::before{left:0;background:var(--c2) 50% calc(480px - var(--s)/2)/var(--s) auto no-repeat,
+var(--c4) 50% calc(2050px - var(--s)/2)/var(--s) auto no-repeat,
+var(--c5) 50% calc(2880px - var(--s)/2)/var(--s) auto no-repeat,
+var(--c1) 50% calc(4450px - var(--s)/2)/var(--s) auto no-repeat,
+var(--c3) 50% calc(5280px - var(--s)/2)/var(--s) auto no-repeat,
+var(--c5) 50% calc(6850px - var(--s)/2)/var(--s) auto no-repeat,
+var(--c7) 50% calc(7680px - var(--s)/2)/var(--s) auto no-repeat,
+var(--c3) 50% calc(9250px - var(--s)/2)/var(--s) auto no-repeat,
+var(--c4) 50% calc(10080px - var(--s)/2)/var(--s) auto no-repeat,
+var(--c7) 50% calc(11650px - var(--s)/2)/var(--s) auto no-repeat,
+var(--c2) 50% calc(12480px - var(--s)/2)/var(--s) auto no-repeat}
+.view::after{right:0;background:var(--c1) 50% calc(210px - var(--s)/2)/var(--s) auto no-repeat,
+var(--c3) 50% calc(1160px - var(--s)/2)/var(--s) auto no-repeat,
+var(--c6) 50% calc(3210px - var(--s)/2)/var(--s) auto no-repeat,
+var(--c7) 50% calc(4160px - var(--s)/2)/var(--s) auto no-repeat,
+var(--c2) 50% calc(5050px - var(--s)/2)/var(--s) auto no-repeat,
+var(--c4) 50% calc(6210px - var(--s)/2)/var(--s) auto no-repeat,
+var(--c6) 50% calc(7160px - var(--s)/2)/var(--s) auto no-repeat,
+var(--c1) 50% calc(8400px - var(--s)/2)/var(--s) auto no-repeat,
+var(--c2) 50% calc(9210px - var(--s)/2)/var(--s) auto no-repeat,
+var(--c5) 50% calc(10160px - var(--s)/2)/var(--s) auto no-repeat,
+var(--c6) 50% calc(11050px - var(--s)/2)/var(--s) auto no-repeat,
+var(--c1) 50% calc(12210px - var(--s)/2)/var(--s) auto no-repeat,
+var(--c3) 50% calc(13160px - var(--s)/2)/var(--s) auto no-repeat}
+}
+/* Sin margen (tableta y teléfono): entre secciones y al final de la página */
+@media screen and (max-width:1359px){
+.view::after{content:"";display:block;height:170px;margin-top:8px;background:var(--c1) 18% 50%/auto 165px no-repeat,var(--c2) 82% 50%/auto 165px no-repeat}
+.g+.g::before,.art h2:nth-of-type(5n)::before{content:"";display:block;height:180px;margin-bottom:20px;background:var(--c3) 50% 50%/auto 180px no-repeat}
+.art h2:nth-of-type(10n)::before{background-image:var(--c4)}.art h2:nth-of-type(15n)::before{background-image:var(--c5)}.art h2:nth-of-type(20n)::before{background-image:var(--c6)}
+}
 </style>
 </head>
 <body>
