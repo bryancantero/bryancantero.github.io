@@ -41,9 +41,6 @@ nav a,nav button{min-height:44px;display:inline-flex;align-items:center;font:500
 nav a:hover,nav a[aria-current]{text-decoration:underline;text-decoration-thickness:3px}
 nav a[aria-current]{text-decoration-color:var(--y)}
 nav button{border:2px solid currentColor;background:none;color:inherit;padding:0 14px;cursor:pointer}@media(hover:hover){nav button:hover{background:var(--y);color:var(--k);border-color:var(--y)}}
-/* La figura ocupa el 66 % superior de la imagen (16:9); el lema va debajo. 64px: alto del menú */
-.hero{padding-block:calc(37.7vw - 64px) 40px;text-align:center}
-.hero p{font-size:19px;line-height:1.5;margin:14px auto 0;max-width:600px;text-wrap:balance}
 .lanes{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:4px;font:600 clamp(10px,1.5vw,15px) "IBM Plex Mono",monospace}
 .lanes i{font-style:normal;aspect-ratio:1.25;display:grid;place-items:center;background:var(--k);color:var(--y)}
 .lanes i.x{background:#c9003f;color:#fff}
@@ -68,7 +65,7 @@ pre{overflow-x:auto;background:var(--k);color:#fff3b8;padding:18px;margin:0 0 1.
 .lic{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px;margin-block:28px 44px}.lic div{border-top:6px solid var(--y);padding-top:14px}.lic p{font-size:16px;margin:8px 0 0}
 #licencia h1,#acerca h1{margin-bottom:20px}#licencia h2,#acerca h2{margin:32px 0 12px}
 footer{background:var(--k);color:#f4f1e4;font-size:15px;text-align:center}footer .in{padding-block:40px 32px}footer p{margin:0 auto}footer .me{font-size:26px;font-weight:900;letter-spacing:-.015em;line-height:1.2}footer .redes{display:flex;flex-wrap:wrap;justify-content:center;gap:0 24px;margin:8px 0 14px;font-size:16px}footer .redes a{min-height:44px;display:inline-flex;align-items:center}
-@media(max-width:860px){.hero{padding-block:110vw 32px}.hero p{font-size:18px;margin-top:12px}.art{grid-template-columns:minmax(0,1fr)}.row{grid-template-columns:minmax(0,1fr)}.lic{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:860px){.art{grid-template-columns:minmax(0,1fr)}.row{grid-template-columns:minmax(0,1fr)}.lic{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:640px){.bars div{grid-template-columns:minmax(0,1fr) auto}.bars u{grid-column:1/-1;grid-row:2}}
 @media(max-width:940px){nav{grid-template-columns:auto 1fr;gap:0 10px}.menu{grid-column:1/-1;grid-row:2}}
 @media(max-width:640px){#tema i{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}.menu{gap:0 14px}nav a{font-size:15px}}
@@ -80,12 +77,19 @@ footer{background:var(--k);color:#f4f1e4;font-size:15px;text-align:center}footer
 .toc ol{margin:0;padding-left:22px}.toc li{margin-bottom:5px}.toc a{text-decoration:none}.toc a:hover{text-decoration:underline}
 #publicado h1{margin-bottom:20px}@media(max-width:640px){th,td{min-width:88px}}.pub{border-top:2px solid var(--ink);padding-top:16px;margin-top:40px}.pub ul{list-style:none;padding:0;margin:14px 0 0}.pub li{display:grid;grid-template-columns:110px minmax(0,1fr);gap:4px 24px;padding-block:12px;border-top:1px solid var(--line)}.pub li small{color:var(--soft);font-size:15px}.pub li p{margin:2px 0 0;color:var(--soft);font-size:16px}
 @media(max-width:640px){.pub li{grid-template-columns:minmax(0,1fr)}}
-.top.home{background:#fdfaf0 url(portada.jpg) 50% 0/100% auto no-repeat;color:#17160f;text-shadow:none}
-@media(max-width:860px){.top.home{background:#fdfaf0 url(portada-movil.jpg) 50% 64px/100% auto no-repeat}}
-@media(max-width:700px){.top.home{background-position:50% 108px}}
-/* Portada nocturna: va después de las reglas de la portada clara. La página siempre pone data-theme */
-:root[data-theme=dark] .top.home{background-color:#16150f;background-image:url(portada-oscura.jpg);color:#f4f1e4;text-shadow:0 1px 12px #16150f}
-@media(max-width:860px){:root[data-theme=dark] .top.home{background-image:url(portada-oscura-movil.jpg)}}
+/* Portada con la figura centrada. Reemplaza TODAS las reglas anteriores de .top.home y .hero, también las que están dentro de @media */
+.top.home{--o:max(0px,108px - 9vw);--papel:#fdfaf0;--a:url(portada.jpg);--m:url(portada-movil.jpg);background:var(--papel) var(--a) 50% var(--o)/100% auto no-repeat;color:#17160f;text-shadow:none}
+:root[data-theme=dark] .top.home{--papel:#16150f;--a:url(portada-oscura.jpg);--m:url(portada-oscura-movil.jpg);color:#f4f1e4}
+.top.home .in{position:relative;min-height:calc(56.25vw + var(--o))}
+.hero{position:absolute;inset:calc(37.5vw + var(--o)) calc(50% - 45vw) auto;text-align:center}
+.hero h1{font-size:clamp(34px,3.6vw,76px)}
+.hero p{font-size:clamp(17px,1.32vw,26px);line-height:1.5;margin:.7em auto 0;max-width:34em;text-wrap:balance}
+@media(max-width:720px){
+.top.home{background:var(--papel)}
+.top.home .in{min-height:0}
+.hero{position:static;margin-inline:calc(50% - 50vw);padding:102vw max(16px,4vw) 40px;background:var(--m) 50% 0/100% auto no-repeat}
+.hero p{font-size:18px}
+}
 </style>
 </head>
 <body>
