@@ -1,10 +1,10 @@
-# Bryan Cantero
+# GodUniverse
 
-Código de mi página personal: https://bryancantero.github.io
+Código de GodUniverse, la página personal de Bryan Cantero: https://bryancantero.github.io
 
 Estudios y hallazgos de computación, química, bioquímica y física, en español e inglés.
 
-*Source of my personal site: studies and findings in computing, chemistry, biochemistry and physics, in Spanish and English.*
+*Source of GodUniverse, Bryan Cantero’s personal site: studies and findings in computing, chemistry, biochemistry and physics, in Spanish and English.*
 
 ## Licencias / Licences
 

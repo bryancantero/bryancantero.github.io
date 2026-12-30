@@ -3,9 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Bryan Cantero</title>
+<title>GodUniverse</title>
+<meta name="author" content="Bryan Cantero">
+<meta property="og:site_name" content="GodUniverse">
 <meta name="description" content="Estudios y hallazgos de computación, química, bioquímica y física, abiertos y con datos para repetirlos.">
-<meta property="og:title" content="Bryan Cantero: la ciencia debería ser de todos">
+<meta property="og:title" content="GodUniverse: la ciencia debería ser de todos">
 <meta property="og:image" content="https://bryancantero.github.io/portada.jpg">
 <script>
 // Antes de pintar: claro por defecto, o el modo elegido con el botón.
@@ -34,7 +36,7 @@ p{margin:0 0 1em;max-width:66ch}
 code,pre{font-family:"IBM Plex Mono",ui-monospace,monospace;font-size:.88em}code{overflow-wrap:anywhere}
 .top{background:#07070d;color:#f6f4ea}
 /* Menú centrado en la página; modo e idioma a la derecha */
-nav{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:0 20px;padding-block:10px}.menu{grid-column:2;display:flex;flex-wrap:wrap;justify-content:center;gap:0 24px}.ops{display:flex;justify-content:flex-end;gap:8px}nav button{white-space:nowrap}
+nav{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:0 20px;padding-block:10px}.menu{grid-column:2;display:flex;flex-wrap:wrap;justify-content:center;gap:0 24px}nav .marca{justify-self:start;font-weight:900;font-size:19px;letter-spacing:-.015em}.ops{display:flex;justify-content:flex-end;gap:8px}nav button{white-space:nowrap}
 nav a,nav button{min-height:44px;display:inline-flex;align-items:center;font:500 16px "Schibsted Grotesk",sans-serif;text-decoration:none}
 nav a:hover,nav a[aria-current]{text-decoration:underline;text-decoration-thickness:3px}
 nav a[aria-current]{text-decoration-color:var(--y)}
@@ -68,9 +70,9 @@ pre{overflow-x:auto;background:var(--k);color:#fff3b8;padding:18px;margin:0 0 1.
 footer{background:var(--k);color:#f4f1e4;font-size:15px;text-align:center}footer .in{padding-block:40px 32px}footer p{margin:0 auto}footer .me{font-size:26px;font-weight:900;letter-spacing:-.015em;line-height:1.2}footer .redes{display:flex;flex-wrap:wrap;justify-content:center;gap:0 24px;margin:8px 0 14px;font-size:16px}footer .redes a{min-height:44px;display:inline-flex;align-items:center}
 @media(max-width:860px){.hero{padding-block:110vw 32px}.hero p{font-size:18px;margin-top:12px}.art{grid-template-columns:minmax(0,1fr)}.row{grid-template-columns:minmax(0,1fr)}.lic{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:640px){.bars div{grid-template-columns:minmax(0,1fr) auto}.bars u{grid-column:1/-1;grid-row:2}}
-@media(max-width:940px){nav{grid-template-columns:minmax(0,1fr)}.menu{grid-column:1}.ops{grid-row:1}}
-@media(max-width:640px){.menu{gap:0 14px}nav a{font-size:15px}}
-@media(max-width:380px){.menu{gap:0 9px}nav a{font-size:14px}}
+@media(max-width:940px){nav{grid-template-columns:auto 1fr;gap:0 10px}.menu{grid-column:1/-1;grid-row:2}}
+@media(max-width:640px){#tema i{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}.menu{gap:0 14px}nav a{font-size:15px}}
+@media(max-width:380px){.menu{gap:0 9px}nav a{font-size:14px}nav .marca{font-size:17px}nav button{padding:0 7px;font-size:14px}}
 .tw{overflow-x:auto;margin:20px 0 28px}table{border-collapse:collapse;width:100%;font-size:15px;line-height:1.4}caption{text-align:left;font-weight:700;padding-bottom:10px}th,td{text-align:left;vertical-align:top;padding:9px 16px 9px 0;border-bottom:1px solid var(--line)}th{border-bottom:2px solid var(--ink);font-weight:700}td:last-child,th:last-child{padding-right:0}
 .art ul{margin:0 0 1.2em;padding-left:20px;max-width:66ch}.art li{margin-bottom:8px}.art h3{margin:28px 0 10px}.art pre{font-size:14px}
 .dia{width:100%;height:auto;display:block;font:600 14px "Schibsted Grotesk",sans-serif}.dia text:not([fill]),.dia g[fill] text{fill:currentColor}figure.f-step{max-width:680px}figure{margin-top:24px}
@@ -89,6 +91,7 @@ footer{background:var(--k);color:#f4f1e4;font-size:15px;text-align:center}footer
 <body>
 <div class="top" id="top"><div class="in">
 <nav aria-label="Principal">
+<a class="marca" href="#inicio" translate="no">GodUniverse</a>
 <div class="menu">
 <a href="#inicio"><span lang="es">Artículos</span><span lang="en">Articles</span></a>
 <a href="#publicado"><span lang="es">Publicado</span><span lang="en">Published</span></a>
@@ -734,7 +737,7 @@ document.getElementById('lang').addEventListener('click',()=>setLang(root.datase
 document.getElementById('tema').addEventListener('click',()=>{const t=root.dataset.theme==='dark'?'light':'dark';root.dataset.theme=t;try{localStorage.setItem('tema',t)}catch{}});
 const show=first=>{const h=location.hash.slice(1),t=h&&document.getElementById(h),v=t&&t.closest('.view'),id=v?v.id:'inicio';
 $('.view').forEach(v=>v.hidden=v.id!==id);document.getElementById('hero').hidden=id!=='inicio';document.getElementById('top').classList.toggle('home',id==='inicio');
-$('nav a').forEach(a=>a.hash.slice(1)===id?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));
+$('.menu a').forEach(a=>a.hash.slice(1)===id?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));
 if(first!==true||location.hash)requestAnimationFrame(()=>v&&t!==v?t.scrollIntoView():scrollTo(0,0))};
 addEventListener('hashchange',show);show(true);
 // Al abrir un enlace directo, el navegador salta a la sección y tapa el menú: se corrige al terminar de cargar.
