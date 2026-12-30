@@ -390,8 +390,8 @@ Error: Failed to build program executable!</pre>
 
 <article class="view" id="pme"><div class="in art">
 <header><h1><span lang="es">Sumar con enteros acelera GROMACS en RDNA 4</span><span lang="en">Adding with integers speeds up GROMACS on RDNA 4</span></h1>
-<p lang="es">Repartir las cargas en la malla de PME ocupaba el 54 % de cada paso en la RX 9070 XT. Hacerlo con enteros de punto fijo multiplica la velocidad por 1.80 en agua de 48 000 átomos.</p>
-<p lang="en">Spreading charges onto the PME grid took 54 % of each step on the RX 9070 XT. Doing it with fixed-point integers gives 1.80 times the speed on 48,000-atom water.</p>
+<p lang="es">Repartir las cargas en la malla de PME ocupaba el 54 % del tiempo de cálculo de la RX 9070 XT, medido con CAS. Hacerlo con enteros de punto fijo multiplica la velocidad por 1.80 en agua de 48 000 átomos.</p>
+<p lang="en">Spreading charges onto the PME grid took 54 % of the computing time of the RX 9070 XT, measured with CAS. Doing it with fixed-point integers gives 1.80 times the speed on 48,000-atom water.</p>
 <p class="meta" lang="es">Bryan Cantero · 7 de diciembre de 2026 · Propuesto a GROMACS</p><p class="meta" lang="en">Bryan Cantero · 7 December 2026 · Proposed to GROMACS</p></header>
 <div>
 <h2><span lang="es">La misma suma, dos velocidades muy distintas</span><span lang="en">The same add, two very different speeds</span></h2>
