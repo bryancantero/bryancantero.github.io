@@ -5,6 +5,7 @@ title: "GodUniverse"
 authors:
   - family-names: Cantero
     given-names: Bryan
+    orcid: "https://orcid.org/0009-0007-1744-562X"
 url: "https://bryancantero.github.io"
 repository-code: "https://github.com/bryancantero/bryancantero.github.io"
 license:
@@ -16,6 +17,7 @@ references:
     authors:
       - family-names: Cantero
         given-names: Bryan
+        orcid: "https://orcid.org/0009-0007-1744-562X"
     year: 2026
     version: "1.0"
     url: "https://bryancantero.github.io/#atomicas"
@@ -24,6 +26,7 @@ references:
     authors:
       - family-names: Cantero
         given-names: Bryan
+        orcid: "https://orcid.org/0009-0007-1744-562X"
     year: 2026
     version: "1.0"
     url: "https://bryancantero.github.io/#amber"
@@ -32,6 +35,7 @@ references:
     authors:
       - family-names: Cantero
         given-names: Bryan
+        orcid: "https://orcid.org/0009-0007-1744-562X"
     year: 2026
     version: "1.0"
     url: "https://bryancantero.github.io/#vina"
@@ -40,6 +44,7 @@ references:
     authors:
       - family-names: Cantero
         given-names: Bryan
+        orcid: "https://orcid.org/0009-0007-1744-562X"
     year: 2026
     version: "1.0"
     url: "https://bryancantero.github.io/#pme"
