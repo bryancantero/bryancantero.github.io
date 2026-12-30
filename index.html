@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="es" data-l="es">
+<html lang="es" data-l="es" data-theme="light">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
@@ -8,10 +8,9 @@
 <meta property="og:title" content="Bryan Cantero: la ciencia debería ser de todos">
 <meta property="og:image" content="https://bryancantero.github.io/portada.jpg">
 <script>
-// Antes de pintar: modo elegido con el botón o, si no hay, el del sistema.
-(()=>{const r=document.documentElement,q=matchMedia('(prefers-color-scheme:dark)'),leer=()=>{try{return localStorage.getItem('tema')}catch{}},
-poner=()=>{const t=leer();r.dataset.theme=t==='light'||t==='dark'?t:q.matches?'dark':'light'};
-poner();q.addEventListener('change',poner);addEventListener('storage',poner)})()
+// Antes de pintar: claro por defecto, o el modo elegido con el botón.
+(()=>{const poner=()=>{let t;try{t=localStorage.getItem('tema')}catch{}document.documentElement.dataset.theme=t==='dark'?'dark':'light'};
+poner();addEventListener('storage',poner)})()
 </script>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;600&family=Schibsted+Grotesk:wght@400;500;700;900&display=swap">
 <style>
