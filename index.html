@@ -64,7 +64,7 @@ aside{font-size:15px;line-height:1.5}aside section{border-top:1px solid var(--li
 pre{overflow-x:auto;background:var(--k);color:#fff3b8;padding:18px;margin:0 0 1.2em;line-height:1.6}
 .lic{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px;margin-block:28px 44px}.lic div{border-top:6px solid var(--y);padding-top:14px}.lic p{font-size:16px;margin:8px 0 0}
 #licencia h1,#acerca h1{margin-bottom:20px}#licencia h2,#acerca h2{margin:32px 0 12px}
-footer{background:var(--k);color:#f4f1e4;font-size:15px;text-align:center}footer .in{padding-block:40px 32px}footer p{margin:0 auto}footer .me{font-size:26px;font-weight:900;letter-spacing:-.015em;line-height:1.2}footer .redes{display:flex;flex-wrap:wrap;justify-content:center;gap:0 24px;margin:8px 0 14px;font-size:16px}footer .redes a{min-height:44px;display:inline-flex;align-items:center}
+footer{background:var(--k);color:#f4f1e4;font-size:15px;text-align:center}footer .in{padding-block:40px 32px}footer p{margin:0 auto}#aviso{color:var(--y);margin-bottom:10px}#aviso:empty{display:none}footer .redes{display:flex;flex-wrap:wrap;justify-content:center;gap:0 24px;margin:0 0 10px;font-size:17px}footer .redes a{min-height:44px;display:inline-flex;align-items:center}
 @media(max-width:860px){.art{grid-template-columns:minmax(0,1fr)}.row{grid-template-columns:minmax(0,1fr)}.lic{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:640px){.bars div{grid-template-columns:minmax(0,1fr) auto}.bars u{grid-column:1/-1;grid-row:2}}
 @media(max-width:940px){nav{grid-template-columns:auto 1fr;gap:0 10px}.menu{grid-column:1/-1;grid-row:2}}
@@ -721,8 +721,8 @@ ninja -C build</pre>
 </div></section>
 </main>
 
-<footer><div class="in"><p class="me">Bryan Cantero</p>
-<div class="redes"><a href="mailto:bancanteroa@poligran.edu.co">bancanteroa@poligran.edu.co</a><a href="https://www.instagram.com/bryancantero_/" rel="me">Instagram</a><a href="https://www.facebook.com/profile.php?id=61597249979306" rel="me">Facebook</a><a href="https://github.com/bryancantero" rel="me">GitHub</a></div>
+<footer><div class="in"><div class="redes"><a id="correo" href="mailto:bancanteroa@poligran.edu.co"><span lang="es">Correo</span><span lang="en">Email</span></a><a href="https://www.instagram.com/bryancantero_/" rel="me">Instagram</a><a href="https://www.facebook.com/profile.php?id=61597249979306" rel="me">Facebook</a><a href="https://github.com/bryancantero" rel="me">GitHub</a></div>
+<p id="aviso" role="status"></p>
 <p>© 2026 · <span lang="es">Textos y figuras: </span><span lang="en">Texts and figures: </span><a href="https://creativecommons.org/licenses/by/4.0/" rel="license">CC BY 4.0</a></p></div></footer>
 
 <script>
@@ -739,6 +739,9 @@ const setLang=l=>{root.dataset.l=root.lang=l;try{localStorage.setItem('lang',l)}
 try{const l=localStorage.getItem('lang');if(l==='en'||l==='es')setLang(l)}catch{}
 document.getElementById('lang').addEventListener('click',()=>setLang(root.dataset.l==='es'?'en':'es'));
 document.getElementById('tema').addEventListener('click',()=>{const t=root.dataset.theme==='dark'?'light':'dark';root.dataset.theme=t;try{localStorage.setItem('tema',t)}catch{}});
+// El enlace abre un correo nuevo; además copia la dirección, por si el equipo no tiene programa de correo.
+document.getElementById('correo').addEventListener('click',async e=>{const d=e.currentTarget.href.slice(7),a=document.getElementById('aviso');let ok=true;try{await navigator.clipboard.writeText(d)}catch{ok=false}
+a.innerHTML=ok?`<span lang="es">Correo copiado: ${d}</span><span lang="en">Email copied: ${d}</span>`:d;clearTimeout(a.t);a.t=setTimeout(()=>a.textContent='',8000)});
 const show=first=>{const h=location.hash.slice(1),t=h&&document.getElementById(h),v=t&&t.closest('.view'),id=v?v.id:'inicio';
 $('.view').forEach(v=>v.hidden=v.id!==id);document.getElementById('hero').hidden=id!=='inicio';document.getElementById('top').classList.toggle('home',id==='inicio');
 $('.menu a').forEach(a=>a.hash.slice(1)===id?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));
