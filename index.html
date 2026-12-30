@@ -283,7 +283,7 @@ var(--c3) 50% calc(13160px - var(--s)/2)/var(--s) auto no-repeat}
 <p lang="es">Algunas sumas atómicas float usan datos que la GPU había leído antes, en lugar del valor correcto. No sé todavía si la causa es el hardware o el firmware.</p>
 <p lang="en">Some atomic float adds use data the GPU had read earlier instead of the correct value. I do not know yet whether the cause is hardware or firmware.</p>
 <p class="meta" lang="es">Bryan Cantero · 30 de diciembre de 2026 · Reporte abierto en AMD y GROMACS</p><p class="meta" lang="en">Bryan Cantero · 30 December 2026 · Report open at AMD and GROMACS</p>
-<div class="dl"><a href="reportes/rx-9070-xt-sumas-atomicas.es.pdf" download lang="es" class="m">Descargar el reporte (PDF)</a><a href="reportes/rx-9070-xt-sumas-atomicas.en.pdf" download lang="en">Download the report (PDF)</a><p lang="es">Versión completa, con apéndices. También <a class="t" href="reportes/rx-9070-xt-sumas-atomicas.en.pdf" download>en inglés</a>.</p><p lang="en">Full version, with appendices. Also <a class="t" href="reportes/rx-9070-xt-sumas-atomicas.es.pdf" download>in Spanish</a>.</p></div></header>
+<div class="dl"><a href="reportes/rx-9070-xt-sumas-atomicas.es.pdf?v=2" download lang="es" class="m">Descargar el reporte (PDF)</a><a href="reportes/rx-9070-xt-sumas-atomicas.en.pdf?v=2" download lang="en">Download the report (PDF)</a><p lang="es">Versión completa, con apéndices. También <a class="t" href="reportes/rx-9070-xt-sumas-atomicas.en.pdf?v=2" download>en inglés</a>.</p><p lang="en">Full version, with appendices. Also <a class="t" href="reportes/rx-9070-xt-sumas-atomicas.es.pdf?v=2" download>in Spanish</a>.</p></div></header>
 <div>
 <h2 id="atomicas-resumen"><span lang="es">Resumen</span><span lang="en">Summary</span></h2>
 <p lang="es">En una RX 9070 XT (chip gfx1201, RDNA 4), GROMACS compilado con HIP se rompía a los pocos segundos: moléculas de agua imposibles de resolver, violaciones de segmento y fallos de memoria de la GPU. En la misma máquina, una RX 7800 XT (gfx1101) hizo 1512 corridas sin ese fallo.</p>
@@ -472,7 +472,7 @@ GPU_MAX_HW_QUEUES=1 ./huellas2 --mode native --work 30 \
 <p lang="es">En la RX 9070 XT, las simulaciones PME de pmemd.hip (pmemd26) se detienen porque el procesador no ve a tiempo una marca que escribe la GPU. Cambiar una sola operación lo corrige.</p>
 <p lang="en">On the RX 9070 XT, PME runs in pmemd.hip (pmemd26) stall because the processor does not see in time a flag that the GPU writes. Changing a single operation fixes it.</p>
 <p class="meta" lang="es">Bryan Cantero · 30 de diciembre de 2026 · Enviado a la lista de Amber</p><p class="meta" lang="en">Bryan Cantero · 30 December 2026 · Sent to the Amber list</p>
-<div class="dl"><a href="reportes/amber-rx-9070-xt.es.pdf" download lang="es" class="m">Descargar el reporte (PDF)</a><a href="reportes/amber-rx-9070-xt.en.pdf" download lang="en">Download the report (PDF)</a><p lang="es">Versión completa, con apéndices. También <a class="t" href="reportes/amber-rx-9070-xt.en.pdf" download>en inglés</a>.</p><p lang="en">Full version, with appendices. Also <a class="t" href="reportes/amber-rx-9070-xt.es.pdf" download>in Spanish</a>.</p></div></header>
+<div class="dl"><a href="reportes/amber-rx-9070-xt.es.pdf?v=2" download lang="es" class="m">Descargar el reporte (PDF)</a><a href="reportes/amber-rx-9070-xt.en.pdf?v=2" download lang="en">Download the report (PDF)</a><p lang="es">Versión completa, con apéndices. También <a class="t" href="reportes/amber-rx-9070-xt.en.pdf?v=2" download>en inglés</a>.</p><p lang="en">Full version, with appendices. Also <a class="t" href="reportes/amber-rx-9070-xt.es.pdf?v=2" download>in Spanish</a>.</p></div></header>
 <div>
 <h2 id="amber-resumen"><span lang="es">Resumen</span><span lang="en">Summary</span></h2>
 <p lang="es">Amber simula el movimiento de proteínas y otras moléculas. Su programa para tarjetas AMD se llama <code>pmemd.hip</code>. En mi RX 9070 XT (chip gfx1201, RDNA 4), las simulaciones con agua explícita y PME se detenían sin dar ningún error.</p>
@@ -562,7 +562,7 @@ GPU_MAX_HW_QUEUES=1 ./huellas2 --mode native --work 30 \
 <p lang="es">Vina-GPU 2.1 fallaba al preparar su código para la RX 9070 XT porque le indicaba al compilador un tamaño mayor que el real. Una línea, repetida en dos lugares de cada programa, lo corrige.</p>
 <p lang="en">Vina-GPU 2.1 failed while preparing its code for the RX 9070 XT because it told the compiler a size larger than the real one. One line, repeated in two places in each program, fixes it.</p>
 <p class="meta" lang="es">Bryan Cantero · 30 de diciembre de 2026 · Corrección propuesta a sus autores</p><p class="meta" lang="en">Bryan Cantero · 30 December 2026 · Fix proposed to its authors</p>
-<div class="dl"><a href="reportes/vina-gpu-amd.es.pdf" download lang="es" class="m">Descargar el reporte (PDF)</a><a href="reportes/vina-gpu-amd.en.pdf" download lang="en">Download the report (PDF)</a><p lang="es">Versión completa, con apéndices. También <a class="t" href="reportes/vina-gpu-amd.en.pdf" download>en inglés</a>.</p><p lang="en">Full version, with appendices. Also <a class="t" href="reportes/vina-gpu-amd.es.pdf" download>in Spanish</a>.</p></div></header>
+<div class="dl"><a href="reportes/vina-gpu-amd.es.pdf?v=2" download lang="es" class="m">Descargar el reporte (PDF)</a><a href="reportes/vina-gpu-amd.en.pdf?v=2" download lang="en">Download the report (PDF)</a><p lang="es">Versión completa, con apéndices. También <a class="t" href="reportes/vina-gpu-amd.en.pdf?v=2" download>en inglés</a>.</p><p lang="en">Full version, with appendices. Also <a class="t" href="reportes/vina-gpu-amd.es.pdf?v=2" download>in Spanish</a>.</p></div></header>
 <div>
 <h2 id="vina-resumen"><span lang="es">Resumen</span><span lang="en">Summary</span></h2>
 <p lang="es">Vina-GPU 2.1 es un programa de acoplamiento molecular: busca cómo encaja una molécula pequeña en una proteína y estima la energía de esa unión. Hace la búsqueda en la tarjeta gráfica con OpenCL. En mi RX 9070 XT (chip gfx1201, RDNA 4) no llegaba a empezar, porque el compilador rechazaba su código.</p>
@@ -670,7 +670,7 @@ ulimit -s 8192
 <p lang="es">Repartir las cargas en la malla de PME es lo que más frena a la RX 9070 XT. Hacerlo con enteros de punto fijo multiplica la velocidad por 1.80 en agua de 48 000 átomos.</p>
 <p lang="en">Spreading charges onto the PME grid is what slows the RX 9070 XT down the most. Doing it with fixed-point integers gives 1.80 times the speed on 48,000-atom water.</p>
 <p class="meta" lang="es">Bryan Cantero · 30 de diciembre de 2026 · Cambio propuesto a GROMACS</p><p class="meta" lang="en">Bryan Cantero · 30 December 2026 · Change proposed to GROMACS</p>
-<div class="dl"><a href="reportes/gromacs-pme-punto-fijo.es.pdf" download lang="es" class="m">Descargar el reporte (PDF)</a><a href="reportes/gromacs-pme-punto-fijo.en.pdf" download lang="en">Download the report (PDF)</a><p lang="es">Versión completa, con apéndices. También <a class="t" href="reportes/gromacs-pme-punto-fijo.en.pdf" download>en inglés</a>.</p><p lang="en">Full version, with appendices. Also <a class="t" href="reportes/gromacs-pme-punto-fijo.es.pdf" download>in Spanish</a>.</p></div></header>
+<div class="dl"><a href="reportes/gromacs-pme-punto-fijo.es.pdf?v=2" download lang="es" class="m">Descargar el reporte (PDF)</a><a href="reportes/gromacs-pme-punto-fijo.en.pdf?v=2" download lang="en">Download the report (PDF)</a><p lang="es">Versión completa, con apéndices. También <a class="t" href="reportes/gromacs-pme-punto-fijo.en.pdf?v=2" download>en inglés</a>.</p><p lang="en">Full version, with appendices. Also <a class="t" href="reportes/gromacs-pme-punto-fijo.es.pdf?v=2" download>in Spanish</a>.</p></div></header>
 <div>
 <h2 id="pme-resumen"><span lang="es">Resumen</span><span lang="en">Summary</span></h2>
 <p lang="es">GROMACS simula cómo se mueven los átomos de una proteína, una membrana o una caja de agua. Con HIP, en una RX 9070 XT (chip gfx1201, RDNA 4), iba, incluso con su mejor ajuste de colas, entre 1.7 y 3.4 veces más lento que en una RX 7800 XT (gfx1101, RDNA 3) en los sistemas que usan PME, el método habitual para las fuerzas eléctricas de largo alcance.</p>
@@ -825,7 +825,7 @@ ninja -C build</pre>
 </div>
 <p lang="es">El código de otros programas que cito en los artículos conserva su licencia: GROMACS, LGPL-2.1; Vina-GPU, Apache 2.0.</p><p lang="en">Code quoted in the articles from other programs keeps its own licence: GROMACS, LGPL-2.1; Vina-GPU, Apache 2.0.</p>
 <h2><span lang="es">Cómo citar</span><span lang="en">How to cite</span></h2>
-<p lang="es">Cada artículo trae su cita. Cuando tenga un DOI, usa ese enlace: apunta a una copia archivada que no cambia.</p><p lang="en">Each article has its citation. Once it has a DOI, use that link: it points to an archived copy that does not change.</p>
+<p lang="es">Usa el enlace del DOI: apunta a una copia archivada que no cambia.</p><p lang="en">Use the DOI link: it points to an archived copy that does not change.</p>
 <div id="citas"></div>
 <h2><span lang="es">Correcciones</span><span lang="en">Corrections</span></h2>
 <p lang="es">Si un artículo tiene un error, la corrección aparece al principio, con su fecha. No se borra lo que decía antes sin avisar.</p><p lang="en">If an article has an error, the correction appears at the top with its date. Nothing it said before is removed without notice.</p>
@@ -861,7 +861,7 @@ ninja -C build</pre>
 const $=s=>document.querySelectorAll(s),root=document.documentElement;
 $('.note').forEach(n=>n.innerHTML='<h3><span lang="es">Licencia y ayuda de IA</span><span lang="en">Licence and AI help</span></h3><p lang="es">Texto y figuras: <a href="#licencia">CC BY 4.0</a>. Hecho con ayuda de Claude (Anthropic); <a href="#acerca">cómo se usó</a>.</p><p lang="en">Text and figures: <a href="#licencia">CC BY 4.0</a>. Made with the help of Claude (Anthropic); <a href="#acerca">how it was used</a>.</p>');
 // Citas: el DOI de cada artículo se escribe solo aquí. Vacío = aún no asignado.
-const DOI={atomicas:'',amber:'',vina:'',pme:''},WEB='https://bryancantero.github.io/#',
+const DOI={atomicas:'10.5281/zenodo.25811268',amber:'10.5281/zenodo.25811389',vina:'10.5281/zenodo.25811502',pme:'10.5281/zenodo.25811629'},WEB='https://bryancantero.github.io/#',
 tit=(id,l)=>document.querySelector(`#${id} h1 [lang=${l}]`).textContent,
 enl=id=>DOI[id]?'https://doi.org/'+DOI[id]:WEB+id,
 cita=(id,l)=>`Cantero, B. (2026). ${tit(id,l)} [${l==='es'?'Reporte técnico, versión 1.0':'Technical report, version 1.0'}].${DOI[id]?' Zenodo.':''} ${enl(id)}`,

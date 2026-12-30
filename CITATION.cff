@@ -20,6 +20,7 @@ references:
         orcid: "https://orcid.org/0009-0007-1744-562X"
     year: 2026
     version: "1.0"
+    doi: "10.5281/zenodo.25811268"
     url: "https://bryancantero.github.io/#atomicas"
   - type: report
     title: "Amber keeps waiting for a signal from the GPU"
@@ -29,6 +30,7 @@ references:
         orcid: "https://orcid.org/0009-0007-1744-562X"
     year: 2026
     version: "1.0"
+    doi: "10.5281/zenodo.25811389"
     url: "https://bryancantero.github.io/#amber"
   - type: report
     title: "Vina-GPU now builds and runs on an AMD card"
@@ -38,6 +40,7 @@ references:
         orcid: "https://orcid.org/0009-0007-1744-562X"
     year: 2026
     version: "1.0"
+    doi: "10.5281/zenodo.25811502"
     url: "https://bryancantero.github.io/#vina"
   - type: report
     title: "Adding with integers speeds up GROMACS on RDNA 4"
@@ -47,4 +50,5 @@ references:
         orcid: "https://orcid.org/0009-0007-1744-562X"
     year: 2026
     version: "1.0"
+    doi: "10.5281/zenodo.25811629"
     url: "https://bryancantero.github.io/#pme"
