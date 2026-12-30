@@ -1,0 +1,45 @@
+cff-version: 1.2.0
+message: "To cite an article, use its own entry under references. / Para citar un artículo, usa su entrada en references."
+type: software
+title: "GodUniverse"
+authors:
+  - family-names: Cantero
+    given-names: Bryan
+url: "https://bryancantero.github.io"
+repository-code: "https://github.com/bryancantero/bryancantero.github.io"
+license:
+  - CC-BY-4.0
+  - MIT
+references:
+  - type: report
+    title: "The RX 9070 XT sometimes adds the wrong value"
+    authors:
+      - family-names: Cantero
+        given-names: Bryan
+    year: 2026
+    version: "1.0"
+    url: "https://bryancantero.github.io/#atomicas"
+  - type: report
+    title: "Amber keeps waiting for a signal from the GPU"
+    authors:
+      - family-names: Cantero
+        given-names: Bryan
+    year: 2026
+    version: "1.0"
+    url: "https://bryancantero.github.io/#amber"
+  - type: report
+    title: "Vina-GPU now builds and runs on an AMD card"
+    authors:
+      - family-names: Cantero
+        given-names: Bryan
+    year: 2026
+    version: "1.0"
+    url: "https://bryancantero.github.io/#vina"
+  - type: report
+    title: "Adding with integers speeds up GROMACS on RDNA 4"
+    authors:
+      - family-names: Cantero
+        given-names: Bryan
+    year: 2026
+    version: "1.0"
+    url: "https://bryancantero.github.io/#pme"
