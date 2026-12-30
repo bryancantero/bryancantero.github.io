@@ -90,6 +90,16 @@ footer{background:var(--k);color:#f4f1e4;font-size:15px;text-align:center}footer
 .hero{position:static;margin-inline:calc(50% - 50vw);padding:102vw max(16px,4vw) 40px;background:var(--m) 50% 0/100% auto no-repeat}
 .hero p{font-size:18px}
 }
+/* orbitales-css */
+nav{position:relative;z-index:1}
+.top.home{--o:max(24px,150px - 9vw)}
+#hg{position:absolute;left:50%;top:-35.5vw;width:19.76vw;height:19.76vw;margin-left:-9.88vw;pointer-events:none}
+.top.home .in{min-height:max(calc(56.25vw + var(--o)),calc(37.5vw + var(--o) + 250px))}
+.hgl{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:0 18px;margin-top:22px;font-size:17px}.hgl>:first-child{flex-basis:100%}.hgl sub{font-size:.8em;line-height:0}
+.hgl button,.hgl a{min-height:44px;display:inline-flex;align-items:center;font:inherit;color:inherit;background:none;border:0;padding:0;cursor:pointer;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}.hgl button:hover,.hgl a:hover{text-decoration-thickness:3px}
+#hgp[data-p="1"] .ve,#hgp[data-p="0"] .pa{display:none}
+@media(max-width:720px){.top.home .in{min-height:0}.hero{position:relative;inset:auto}#hg{top:-1.28vw;width:42.64vw;height:42.64vw;margin-left:-21.32vw}}
+/* fin orbitales-css */
 </style>
 </head>
 <body>
@@ -108,6 +118,12 @@ footer{background:var(--k);color:#f4f1e4;font-size:15px;text-align:center}footer
 <h1><span lang="es">La ciencia debería ser de todos</span><span lang="en">Science should belong to everyone</span></h1>
 <p lang="es">Estudios y hallazgos de computación, química, bioquímica y física: qué medí, cómo repetirlo y qué falta por saber.</p>
 <p lang="en">Studies and findings in computing, chemistry, biochemistry and physics: what I measured, how to repeat it and what is still unknown.</p>
+<!-- orbitales -->
+<canvas id="hg" width="2" height="2" aria-hidden="true"></canvas>
+<div class="hgl"><span><span lang="es">Orbitales del mercurio (Hg): </span><span lang="en">Mercury (Hg) orbitals: </span><b id="hgn" translate="no">5d</b></span>
+<button id="hgp" type="button" data-p="1"><span class="pa"><span lang="es">Pausar</span><span lang="en">Pause</span></span><span class="ve"><span lang="es">Animar</span><span lang="en">Play</span></span></button>
+<a href="#orbitales"><span lang="es">Cómo se calcularon</span><span lang="en">How they were calculated</span></a></div>
+<!-- fin orbitales -->
 </div>
 </div></div>
 
@@ -716,6 +732,13 @@ ninja -C build</pre>
 <p lang="en">I work with the help of Claude (Anthropic) on test programs, analysis and writing. Claude is not an author. I review what is published and take responsibility for it.</p>
 <h2><span lang="es">Independencia</span><span lang="en">Independence</span></h2>
 <p lang="es">Esta es una página personal. No representa a ninguna universidad ni empresa, ni a AMD, GROMACS, Amber o Vina-GPU.</p><p lang="en">This is a personal page. It does not represent any university or company, nor AMD, GROMACS, Amber or Vina-GPU.</p>
+<!-- orbitales-info -->
+<h2 id="orbitales"><span lang="es">Los orbitales de la portada</span><span lang="en">The orbitals on the cover</span></h2>
+<p lang="es">La nube que gira alrededor de la cabeza muestra los 13 orbitales externos del mercurio, de configuración [Xe] 4f<sup>14</sup> 5d<sup>10</sup> 6s<sup>2</sup>: uno 6s, cinco 5d y siete 4f. Cada punto es una posición tomada al azar según la probabilidad de encontrar allí al electrón, dentro de la esfera que reúne el 90 %. Los dos colores son los dos signos de la función de onda.</p>
+<p lang="en">The cloud turning around the head shows the 13 outer orbitals of mercury, with configuration [Xe] 4f<sup>14</sup> 5d<sup>10</sup> 6s<sup>2</sup>: one 6s, five 5d and seven 4f. Each point is a position drawn at random according to the probability of finding the electron there, within the sphere that holds 90%. The two colours are the two signs of the wave function.</p>
+<p lang="es">Las formas salen de un cálculo Hartree-Fock del átomo con todos sus electrones, hecho en PySCF con la base x2c-QZVPall y relatividad escalar (X2C). No incluye el acoplamiento espín-órbita ni la correlación electrónica. El radio medio es de 151 pm en 6s, 78 pm en 5d y 25 pm en 4f; aquí cada uno se amplía hasta un tamaño parecido para poder verlo. El giro y el paso de un orbital a otro son solo de la animación: el átomo no se mueve así.</p>
+<p lang="en">The shapes come from an all-electron Hartree-Fock calculation of the atom, done in PySCF with the x2c-QZVPall basis and scalar relativity (X2C). It leaves out spin-orbit coupling and electron correlation. The mean radius is 151 pm for 6s, 78 pm for 5d and 25 pm for 4f; here each one is enlarged to a similar size so it can be seen. The turning and the change from one orbital to the next belong to the animation only: the atom does not move like that.</p>
+<!-- fin orbitales-info -->
 <h2><span lang="es">Contacto</span><span lang="en">Contact</span></h2>
 <p><a href="mailto:bancanteroa@poligran.edu.co">bancanteroa@poligran.edu.co</a><br><a href="https://github.com/bryancantero">github.com/bryancantero</a><br><a href="https://www.instagram.com/bryancantero_/">Instagram</a> · <a href="https://www.facebook.com/profile.php?id=61597249979306">Facebook</a></p>
 </div></section>
@@ -752,5 +775,60 @@ addEventListener('load',()=>{if(location.hash)show()});
 }
 </script>
 <style>[hidden]{display:none!important}</style>
+<!-- orbitales-js -->
+<script>
+// Orbitales externos del mercurio, [Xe] 4f14 5d10 6s2. Cada punto es una posición tomada al azar según |ψ|².
+// RAD: radios (milésimas del máximo) en 64 cuantiles, de un cálculo Hartree-Fock relativista escalar; NOD: cuantiles donde ψ cambia de signo.
+(()=>{
+const RAD=[[60,159,197,315,343,361,376,389,400,411,421,430,439,448,457,465,473,481,489,497,504,512,520,527,535,543,550,558,565,573,581,589,597,605,613,621,629,638,646,655,664,673,683,692,702,712,722,733,744,756,767,780,792,806,820,835,850,867,885,904,924,947,971,999],[37,135,169,284,322,342,358,371,382,393,403,412,421,430,438,447,455,462,470,478,485,493,500,508,515,523,530,538,545,553,561,569,576,584,592,601,609,617,626,635,644,653,662,672,682,692,703,714,725,737,749,762,776,790,805,820,837,855,874,894,917,941,968,999],[144,212,242,264,281,297,311,323,335,347,357,367,377,387,396,406,415,423,432,441,449,458,466,475,483,492,500,509,517,526,534,543,552,561,570,579,588,597,607,617,626,636,647,657,668,679,691,702,715,727,740,754,768,783,799,815,832,851,870,892,915,940,968,999]],NOD=[[0.009, 0.043], [0.009, 0.047], []];
+const lista=[['6s','',0,()=>1,1],
+['5d','z²',1,(x,y,z)=>3*z*z-1,2],['5d','x²−y²',1,(x,y)=>x*x-y*y,1],['5d','xy',1,(x,y)=>x*y,.5],['5d','xz',1,(x,y,z)=>x*z,.5],['5d','yz',1,(x,y,z)=>y*z,.5],
+['4f','z³',2,(x,y,z)=>5*z*z*z-3*z,2],['4f','xz²',2,(x,y,z)=>x*(5*z*z-1),1.378],['4f','yz²',2,(x,y,z)=>y*(5*z*z-1),1.378],['4f','xyz',2,(x,y,z)=>x*y*z,.19246],['4f','z(x²−y²)',2,(x,y,z)=>z*(x*x-y*y),.38491],['4f','x(x²−3y²)',2,(x,y)=>x*(x*x-3*y*y),1],['4f','y(3x²−y²)',2,(x,y)=>y*(3*x*x-y*y),1]];
+const cv=document.getElementById('hg'),g=cv.getContext('2d'),hero=document.getElementById('hero'),boton=document.getElementById('hgp'),nombre=document.getElementById('hgn');
+if(!g)return;
+const N=4000,LADO=520,RMAX=[205,248,240],PASO=6500,CAMBIO=1700,raiz=document.documentElement;
+let sem=80;const az=()=>{sem=sem+0x6D2B79F5|0;let t=Math.imul(sem^sem>>>15,1|sem);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296};
+const nubes=[],nube=i=>nubes[i]||(nubes[i]=(()=>{const[,,k,f,mx]=lista[i],a=new Float32Array(N*4);
+for(let n=0;n<N;){const z=2*az()-1,p=6.283185*az(),s=Math.sqrt(1-z*z),x=s*Math.cos(p),y=s*Math.sin(p),v=f(x,y,z)/mx;if(az()>v*v)continue;
+const q=az(),u=q*63,j=Math.min(62,u|0),r=(RAD[k][j]+(RAD[k][j+1]-RAD[k][j])*(u-j))/999*RMAX[k];
+let sg=v<0?-1:1;for(const c of NOD[k])if(q>c)sg=-sg;
+a.set([x*r,y*r,z*r,sg],n++*4)}return a})());
+const fase=new Float32Array(N).map(az);
+// Silueta: lo que queda detrás de la cabeza se oculta; lo que pasa delante se pinta en claro.
+let sil=null;const im=new Image;im.onload=()=>{const c=document.createElement('canvas');c.width=c.height=208;const h=c.getContext('2d',{willReadFrequently:true});h.drawImage(im,0,0);const d=h.getImageData(0,0,208,208).data;sil=new Uint8Array(43264).map((_,i)=>d[i*4]);pinta()};
+im.src='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAANAAAADQAQAAAABe39LZAAAB/ElEQVR42u1XO3LCQAx9K3uIi8ywJV18hBwgBUfiBvFRchQfxVXSko5JPFaKBePVSvgDXawCjN887dNKqxXAaqutttpqq/1LK0zkpfu0IGY+6Yhj5m7wm66PGwBOhwoAaFTI9x8JVAr9JLRsVGiPWEd2faxDCLXlUBXvBm4FRDZrGIKA8lGWxyyFhcz0JNYNyI+y8oetVS5ijadimcNu3lrnonBV4jnjs6XFliehzxLvE6i4K+R5UN8Wjo9eq0mgNj63tx32Jz5r5RtKs2s6/EohPn//KKxKaB/YVuR/wDrZMloR8bQ97MzdgOvEi0kOOYo8ZlX2HtZCzLQCaEaS0qrQUezktLVOUe3OKlH9/mpHWLUKdWa+QsLcXIVsQ27RqWTh9CHH3D1S4R1QNZdF8QiQsEoVykdkeHtY0seeVwB4UmebRsw2V3sKjeioRPh+vqQ+7PvrN5Hx1ofX6C2PmbkVrIMqeiAvWKPKizz2Y+iQVhn+ori3LK1XeEg2oL7UJSfQtw+sTJ+2SZvxwrRKAHbK3VUFqLTrcK+83/fDemI1QKpAoARIFQiEuHYa9AyQIZAA0gXCAVnUAodYTcnB1wpQZBqkawc8yP63Q/b/I0rn3cvxJTslZA8ipG9GqP3aopFb0Nn2ZGLlrc6WW4i/xSoWKCwWdeyc/JI+/weVgudM5ZKcHQAAAABJRU5ErkJggg==';
+const gota=(c,r)=>{const s=document.createElement('canvas');s.width=s.height=32;const h=s.getContext('2d'),d=h.createRadialGradient(16,16,0,16,16,16);d.addColorStop(0,c);d.addColorStop(r,c);d.addColorStop(1,c.replace(/[\d.]+\)$/,'0)'));h.fillStyle=d;h.fillRect(0,0,32,32);return s};
+const juego=l=>l.map(c=>[gota(`rgba(${c},.95)`,.55),gota(`rgba(${c},.085)`,.05)]);
+// orden: − y + sobre el papel, − y + sobre la figura
+const tintas={light:juego(['20,18,16','200,4,56','255,240,190','255,96,138']),dark:juego(['250,246,228','240,34,86','250,246,228','255,86,130'])};
+let t=PASO,antes=0,marcha=!matchMedia('(prefers-reduced-motion:reduce)').matches,visible=true,pend=0,actual=-1;
+const pinta=()=>{if(!sil||hero.hidden)return;
+const px=Math.round(cv.clientWidth*Math.min(devicePixelRatio||1,2));if(!px)return;if(cv.width!==px)cv.width=cv.height=px;
+const e=px/LADO,i=Math.floor(t/PASO)%lista.length,w=t%PASO,A=nube(i),B=nube((i+1)%lista.length),m0=(w-(PASO-CAMBIO))/CAMBIO,ver=m0>.5?(i+1)%lista.length:i;
+if(ver!==actual){actual=ver;const[a,b]=lista[ver];nombre.innerHTML=a+(b?`<sub>${b}</sub>`:'')}
+const T=tintas[raiz.dataset.theme==='dark'?'dark':'light'],g1=t/9000*6.283185/2+.5,c1=Math.cos(g1),s1=Math.sin(g1),ct=Math.cos(.42),st=Math.sin(.42),cr=Math.cos(-.62),sr=Math.sin(-.62);
+g.clearRect(0,0,px,px);
+for(let n=0;n<N;n++){const o=n*4;let x=A[o],y=A[o+1],z=A[o+2],s=A[o+3];
+if(m0>0){let m=Math.min(1,Math.max(0,m0*1.5-fase[n]*.5));m=m*m*(3-2*m);x+=(B[o]-x)*m;y+=(B[o+1]-y)*m;z+=(B[o+2]-z)*m;if(m>.5)s=B[o+3]}
+const X=x*c1-y*s1,Y=x*s1+y*c1,h=z*ct-Y*st,d=z*st+Y*ct, // gira sobre su eje; d<0 queda lejos
+u=X*cr-h*sr,v=-(X*sr+h*cr),mx=(u+260)*.4|0,my=(v+260)*.4|0,dentro=mx>=0&&my>=0&&mx<208&&my<208&&sil[my*208+mx]>110;
+if(dentro&&d<0)continue;
+const tope=Math.min(1,Math.max(0,(v+cimaV)/34));if(!tope)continue;
+const prof=.72+.28*Math.max(-1,Math.min(1,d/200)),lav=n%3===0,k=lav?58:3.1+2.6*fase[n]*fase[n],q=k*prof*e,img=T[(dentro?2:0)+(s>0?1:0)][lav?1:0];
+g.globalAlpha=tope*(lav?1:.55+.45*prof);g.drawImage(img,(u+260)*e-q/2,(v+260)*e-q/2,q,q)}
+g.globalAlpha=1};
+let cimaV=0;const mide=()=>{const a=cv.getBoundingClientRect(),b=document.querySelector('nav').getBoundingClientRect();cimaV=a.width?(a.top+a.height/2-b.bottom+8)/a.width*LADO:0;pinta()};
+const cuadro=a=>{pend=0;if(!marcha||!visible||hero.hidden)return antes=0;
+if(!antes||a-antes>=31){t+=antes?Math.min(a-antes,100):0;antes=a;pinta()}pend=requestAnimationFrame(cuadro)};
+const sigue=()=>{if(!pend&&marcha&&visible&&!hero.hidden){antes=0;pend=requestAnimationFrame(cuadro)}};
+const rotulo=()=>{boton.dataset.p=marcha?'1':'0'};
+boton.addEventListener('click',()=>{marcha=!marcha;rotulo();sigue()});
+if('IntersectionObserver'in window)new IntersectionObserver(l=>{visible=l[l.length-1].isIntersecting;sigue()}).observe(cv);
+new MutationObserver(()=>{pinta()}).observe(raiz,{attributes:true,attributeFilter:['data-theme']});
+addEventListener('resize',mide);addEventListener('hashchange',()=>requestAnimationFrame(()=>{mide();sigue()}));
+rotulo();mide();sigue();
+})();
+</script>
+<!-- fin orbitales-js -->
 </body>
 </html>
