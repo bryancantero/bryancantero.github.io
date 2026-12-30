@@ -101,6 +101,49 @@ nav{position:relative;z-index:1}
 @media(max-width:720px){.top.home .in{min-height:0}.hero{position:relative;inset:auto}#hg{top:-1.28vw;width:42.64vw;height:42.64vw;margin-left:-21.32vw}}
 /* fin orbitales-css */
 </style>
+<style>
+/* ===== Acuarela en toda la página. Va al final del estilo, después de la portada ===== */
+:root{--bg:light-dark(#fdfaf0,#16150f);--soft:light-dark(#55523f,#bdb9a7);--line:light-dark(#d8d3bf,#3b382c);
+--papel-t:url(acuarela/papel.webp);--izq:url(acuarela/izq.webp);--der:url(acuarela/der.webp);--mancha:url(acuarela/mancha.webp);--marco:url(acuarela/marco.webp);--trazo:url(acuarela/trazo.webp);--pie:url(acuarela/pie.webp);--pie-c:#17160f}
+:root[data-theme=dark]{--papel-t:url(acuarela/papel-oscuro.webp);--izq:url(acuarela/izq-oscuro.webp);--der:url(acuarela/der-oscuro.webp);--mancha:url(acuarela/mancha-oscuro.webp);--marco:url(acuarela/marco-oscuro.webp);--trazo:url(acuarela/trazo-oscuro.webp);--pie:url(acuarela/pie-oscuro.webp);--pie-c:#0d0c09}
+body{background:var(--bg) var(--papel-t)}
+/* Cabecera de las vistas interiores: el mismo papel */
+.top:not(.home){background:none;color:var(--ink)}
+.top{position:relative;z-index:1}
+/* Manchas solo en los márgenes: cada franja mide lo que el margen, así que nunca hay pintura debajo del texto */
+main{position:relative;isolation:isolate;--margen:calc(max(0px,50vw - 590px) + max(16px,4vw) - 8px);--fuera:min(0px,50vw - 920px);--sube:0px;--pie-h:240px}
+.top:not(.home)+main{--sube:-64px}
+main::before,main::after{content:"";position:absolute;z-index:-1;top:var(--sube);bottom:calc(-1*var(--pie-h));width:min(470px,var(--margen));pointer-events:none;-webkit-mask:linear-gradient(transparent,#000 160px),linear-gradient(var(--lado),#000 calc(100% - 28px),transparent);-webkit-mask-composite:source-in;mask:linear-gradient(transparent,#000 160px),linear-gradient(var(--lado),#000 max(50%,100% - 28px),transparent);mask-composite:intersect}
+main::before{--lado:to right;left:0;background:var(--izq) var(--fuera) 0/470px auto repeat-y}
+main::after{--lado:to left;right:0;background:var(--der) right var(--fuera) top 0/470px auto repeat-y}
+/* Líneas a pincel */
+.row,.pub{border-top:0;background:var(--trazo) 0 0/1400px 14px repeat-x}
+.art header{border-bottom:0;background:var(--trazo) 0 100%/1400px 14px repeat-x;padding-bottom:34px}
+.row{padding-top:34px}.pub{padding-top:26px}
+.lic div{border-top:0;background:var(--trazo) 0 0/1400px 14px repeat-x;padding-top:24px}
+/* Botones con marco pintado; el elegido, con una aguada amarilla */
+nav button,.areas button{border:0;border-image:none;position:relative;isolation:isolate}
+nav button::before,.areas button::before,.dl>a::before{content:"";position:absolute;z-index:-1;inset:-4px;border:14px solid transparent;border-image:var(--marco) 24 fill/14px stretch}
+nav button:hover,.areas button:hover{background:none}
+.areas button[aria-pressed=true]{background:none;color:var(--k)}
+.areas button[aria-pressed=true]::before,.dl>a::before{border-image-source:url(acuarela/boton.webp)}
+@media(hover:hover){nav button:hover,.areas button:hover{background:none;color:var(--k)}nav button:hover::before,.areas button:hover::before{border-image-source:url(acuarela/boton.webp)}}
+.dl>a,.dl>a:hover{position:relative;isolation:isolate;background:none;border:0;color:var(--k)}.dl>a:hover{text-decoration:underline;text-decoration-thickness:3px}
+/* Franja amarilla y recuadros: aguada con borde irregular */
+.more,.fix{background:none;position:relative;isolation:isolate}
+.more::before,.fix::before{content:"";position:absolute;z-index:-1;inset:-14px -16px;border:44px solid transparent;border-image:var(--mancha) 60 fill/44px stretch}
+.more{overflow-x:clip}.more::before{inset:0 -40px}
+.fix{padding:18px 20px;margin-block:8px 36px}
+/* Pie: nubes que bajan a la tinta */
+footer{background:var(--pie-c);position:relative;margin-top:240px}
+footer::before{content:"";position:absolute;left:0;right:0;bottom:calc(100% - 1px);height:300px;background:var(--pie) 50% 100%/1800px 300px repeat-x;pointer-events:none}
+@media(max-width:1180px){main{--fuera:-70px}main::before,main::after{background-size:235px auto}}
+@media(max-width:860px){
+main{--pie-h:130px;--fuera:-60px}
+footer{margin-top:130px}footer::before{height:180px;background-size:1080px 180px}
+}
+@media print{main::before,main::after,footer::before{display:none}body{background:none}}
+</style>
 </head>
 <body>
 <div class="top" id="top"><div class="in">
