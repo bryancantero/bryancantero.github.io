@@ -215,6 +215,36 @@ var(--c3) 50% calc(13160px - var(--s)/2)/var(--s) auto no-repeat}
 #plantas{--c1:var(--nebulosa);--c2:var(--cometa);--c3:var(--planetaria);--c4:var(--galaxia);--c5:var(--cumulo);--c6:var(--eclipse);--c7:var(--supernova)}
 @media screen and (max-width:1359px){#plantas .art h2::before{content:none}}
 /* fin plantas-css */
+/* mercurio-css */
+#ver-mercurio{--pos:#c80438;--neg:#17160f;--grow:#c9003f;--tinta:78%;--s1:#17160f;--s2:#c9003f;--s3:#2f6b3f;--s4:#2b5d8a;--s5:#c98500;--s6:#7a4b9a}
+:root[data-theme=dark] #ver-mercurio{--pos:#ff4a78;--neg:#f4f1e4;--grow:#ff5c86;--tinta:100%;--s1:#f4f1e4;--s2:#ff5c86;--s3:#8fd0a0;--s4:#7db8e8;--s5:#ffd21f;--s6:#b99be0}
+#ver-mercurio .lead{font-size:20px;line-height:1.45;margin:16px 0 28px}#ver-mercurio .tenue{color:var(--soft)}#ver-mercurio .chico{font-size:15px;line-height:1.5;color:var(--soft)}
+#ver-mercurio .visor{display:grid;grid-template-columns:minmax(0,1.45fr) minmax(0,1fr);gap:clamp(16px,3vw,44px)}
+#ver-mercurio .esc{position:relative;height:clamp(340px,64vh,600px)}#ver-mercurio canvas{width:100%;height:100%;display:block;touch-action:pan-y}#vm-orb{cursor:grab;-webkit-mask:linear-gradient(transparent,#000 9%,#000 91%,transparent),linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent);-webkit-mask-composite:source-in;mask:linear-gradient(transparent,#000 9%,#000 91%,transparent),linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent);mask-composite:intersect}
+#ver-mercurio .regla{position:absolute;left:0;bottom:6px;font-size:14px;pointer-events:none}#ver-mercurio .regla i{display:block;height:3px;background:var(--ink);margin-bottom:3px}
+#vm-key{position:absolute;right:0;top:0;font-size:14px;line-height:1.5;text-align:right;pointer-events:none}#vm-key b{display:inline-block;width:10px;height:10px;border-radius:50%;margin-left:7px}
+#ver-mercurio .lado{display:grid;gap:18px;align-content:start}#ver-mercurio .lado p,#ver-mercurio .areas{margin:0}#ver-mercurio .areas{justify-content:flex-start;gap:12px}#ver-mercurio .lado h3{font-size:23px;font-weight:900}
+#ver-mercurio .ajustes{display:flex;flex-wrap:wrap;gap:8px 20px}#ver-mercurio label{display:grid;gap:2px;font-size:14px;color:var(--soft)}#ver-mercurio label.zoom{flex:1 1 160px}
+#ver-mercurio input{width:100%;height:44px;margin:0;accent-color:var(--grow)}#ver-mercurio select{font:inherit;font-size:16px;min-height:44px;color:var(--ink);background:var(--bg);border:2px solid var(--ink);padding:0 10px}
+#ver-mercurio .nums,#ver-mercurio .datos{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px 16px}#ver-mercurio .nums div,#ver-mercurio .datos div{background:var(--trazo) 0 0/1400px 14px repeat-x;padding-top:20px;font-size:14px;line-height:1.35;color:var(--soft)}
+#ver-mercurio .nums b,#ver-mercurio .datos b{display:block;font-size:23px;font-weight:900;line-height:1.2;color:var(--ink)}#ver-mercurio .nums .cfg{font-size:17px}#ver-mercurio .datos{grid-template-columns:repeat(auto-fit,minmax(150px,1fr));margin-top:20px}#ver-mercurio .datos b{font-size:27px}
+#ver-mercurio section{margin-top:64px;background:var(--trazo) 0 0/1400px 14px repeat-x;padding-top:34px}#ver-mercurio h2{margin-bottom:12px}
+#ver-mercurio .dos{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:32px clamp(24px,4vw,56px);margin-top:20px}#ver-mercurio .dos h3+.chico{margin:4px 0 12px}
+#ver-mercurio svg{display:block;width:100%;overflow:visible}#ver-mercurio svg text{fill:var(--soft);font-size:14px}
+#vm-cmp{display:grid;gap:2px}#vm-cmp button{display:grid;grid-template-columns:34px minmax(0,1fr) 66px;gap:8px;align-items:center;font:inherit;font-size:15px;color:inherit;background:none;border:0;min-height:44px;padding:0 6px;text-align:left;cursor:pointer}
+#vm-cmp button:hover,#vm-cmp button[aria-pressed=true]{background:var(--pale)}#vm-cmp span:last-child{text-align:right;font-variant-numeric:tabular-nums}
+#ver-mercurio .trk{position:relative;height:14px}#ver-mercurio .trk i{position:absolute;top:0;bottom:0}#ver-mercurio .trk::after{content:"";position:absolute;left:78%;top:-8px;bottom:-8px;width:1px;background:var(--soft)}
+#vm-ie{display:grid;gap:14px;margin-top:14px}#vm-ie p{display:flex;justify-content:space-between;gap:12px;max-width:none;margin:0 0 3px;font-size:15px}#vm-ie i{display:block;height:14px;background:var(--ink)}
+/* El espectro va sobre una mancha de tinta en los dos modos: es luz, y sobre papel claro el amarillo no se vería */
+#vm-spec{position:relative;isolation:isolate;height:clamp(150px,20vw,220px);margin:26px 0 8px;color:#f4f1e4}#vm-spec::before{content:"";position:absolute;z-index:-1;inset:0 -8px 28px;background:#0d0c09;filter:url(#vm-borde)}
+#vm-spec i{position:absolute;bottom:40px;width:3px;margin-left:-1px}#vm-spec i.uv{width:1px;background:repeating-linear-gradient(#bdb9a7 0 5px,transparent 5px 10px)}
+#vm-spec>span{position:absolute;bottom:0;font-size:14px;line-height:1.4;color:var(--soft);transform:translateX(-50%);white-space:nowrap}#vm-spec em{position:absolute;top:12px;padding-left:12px;font-size:14px;font-style:normal}
+#vm-lines{font-size:16px}#vm-lines tbody tr{cursor:pointer}#vm-lines tbody tr.on{background:var(--pale)}#vm-lines td{padding-block:0;vertical-align:middle;white-space:nowrap}#vm-lines button{font:inherit;color:inherit;background:none;border:0;min-height:44px;padding:0 8px;width:100%;display:flex;align-items:center;gap:8px;cursor:pointer}#vm-lines button b{width:12px;height:24px;flex:none}#vm-lines th,#vm-lines td{min-width:0}
+#vm-lvT{min-height:6.2em}#ver-mercurio .gota{height:clamp(220px,28vw,360px);margin-top:0}
+@media(max-width:860px){#ver-mercurio .visor,#ver-mercurio .dos{grid-template-columns:minmax(0,1fr)}#ver-mercurio .esc{height:clamp(300px,54vh,460px)}}
+@media(max-width:480px){#ver-mercurio .int{display:none}}
+#ver-mercurio{--c1:var(--planetaria);--c2:var(--supernova);--c3:var(--galaxia);--c4:var(--pulsar);--c5:var(--cometa);--c6:var(--nebulosa);--c7:var(--eclipse)}
+/* fin mercurio-css */
 </style>
 <style>
 /* ===== Portada nueva: el universo desde la nada. Va al final ===== */
@@ -314,8 +344,8 @@ var(--c3) 50% calc(13160px - var(--s)/2)/var(--s) auto no-repeat}
 <div class="areas" id="areas" role="group" aria-label="Área / Field"></div>
 <!-- Zonas: para mover un trabajo basta pasar su fila a otra zona. Los botones salen de los títulos de cada zona. -->
 <section class="g" id="fisica"><h2 class="sec"><span lang="es">Física y fisicoquímica</span><span lang="en">Physics and physical chemistry</span></h2>
-<p class="intro" lang="es">Dinámica molecular y acoplamiento en tarjetas gráficas: qué falla, cómo se corrige y cuánto tarda.</p>
-<p class="intro" lang="en">Molecular dynamics and docking on graphics cards: what fails, how to fix it and how long it takes.</p>
+<p class="intro" lang="es">Dinámica molecular y acoplamiento en tarjetas gráficas: qué falla, cómo se corrige y cuánto tarda. Y el átomo de mercurio, para mirarlo por dentro.</p>
+<p class="intro" lang="en">Molecular dynamics and docking on graphics cards: what fails, how to fix it and how long it takes. And the mercury atom, to look inside it.</p>
 <a class="row" href="#atomicas">
 <small><span lang="es">Computación<br>30 dic 2026<br>Con reporte en PDF</span><span lang="en">Computing<br>30 Dec 2026<br>With PDF report</span></small>
 <div><h2><span lang="es">La RX 9070 XT a veces suma un dato equivocado</span><span lang="en">The RX 9070 XT sometimes adds the wrong value</span></h2>
@@ -336,6 +366,11 @@ var(--c3) 50% calc(13160px - var(--s)/2)/var(--s) auto no-repeat}
 <div><h2><span lang="es">Sumar con enteros acelera GROMACS en RDNA 4</span><span lang="en">Adding with integers speeds up GROMACS on RDNA 4</span></h2>
 <p lang="es">Las sumas float atómicas son muy lentas en esta tarjeta. El punto fijo evita usarlas en PME.</p><p lang="en">Atomic float adds are very slow on this card. Fixed point avoids them in PME.</p></div>
 <div class="k"><b class="big">1.80×</b><span lang="es">de velocidad en agua, 48 000 átomos: de 149.3 a 269.4 ns/día</span><span lang="en">speed on water, 48,000 atoms: 149.3 to 269.4 ns/day</span></div></a>
+<a class="row" href="#ver-mercurio">
+<small><span lang="es">Química<br>Física<br>31 dic 2026<br>Página interactiva</span><span lang="en">Chemistry<br>Physics<br>31 Dec 2026<br>Interactive page</span></small>
+<div><h2><span lang="es">Ver el mercurio</span><span lang="en">Seeing mercury</span></h2>
+<p lang="es">Sus orbitales en 3D, con y sin relatividad, y la luz que emite. Se giran, se cortan y se comparan.</p><p lang="en">Its orbitals in 3D, with and without relativity, and the light it emits. Turn them, slice them and compare them.</p></div>
+<div class="k"><b class="big">14.1 %</b><span lang="es">se encoge el orbital 6s al incluir la relatividad</span><span lang="en">shrinkage of the 6s orbital once relativity is included</span></div></a>
 </section>
 <section class="g" id="bioquimica"><h2 class="sec"><span lang="es">Bioquímica</span><span lang="en">Biochemistry</span></h2>
 <p class="intro" lang="es">Proteínas y las moléculas que se unen a ellas.</p>
@@ -1139,6 +1174,53 @@ ninja -C build</pre>
 <section class="note"></section>
 </aside></div></article>
 <!-- fin plantas-vista -->
+<!-- mercurio -->
+<section class="view" id="ver-mercurio"><div class="in" id="vm-v">
+<h1><span lang="es">Ver el mercurio</span><span lang="en">Seeing mercury</span></h1>
+<p lang="es" class="lead">Cada punto es un lugar donde podrías encontrar al electrón. Donde hay más puntos, es más probable. Arrastra para girarlo.</p><p lang="en" class="lead">Each dot is a place where you could find the electron. Where there are more dots, it is more likely. Drag to turn it.</p>
+<div class="visor">
+<div class="esc"><canvas id="vm-orb" role="img" aria-label="Nube de puntos 3D del orbital elegido / 3D point cloud of the chosen orbital"></canvas><div class="regla"><i id="vm-barI"></i><span id="vm-barT"></span></div><div id="vm-key"></div></div>
+<div class="lado">
+<div class="areas" id="vm-pick" role="group" aria-label="Qué ver / What to see"></div>
+<div class="areas"><button type="button" id="vm-rel" aria-pressed="true"><span lang="es">Con relatividad</span><span lang="en">With relativity</span></button><button type="button" id="vm-nr" aria-pressed="false"><span lang="es">Sin relatividad</span><span lang="en">Without relativity</span></button><button type="button" id="vm-cut" aria-pressed="false"><span lang="es">Ver un corte</span><span lang="en">See a slice</span></button></div>
+<div class="ajustes"><label id="vm-mWrap"><span lang="es">Orientación</span><span lang="en">Orientation</span><select id="vm-mSel"></select></label><label class="zoom"><span lang="es">Acercar</span><span lang="en">Zoom in</span><input type="range" id="vm-zoom" min="-1" max="4" step=".02" value="0"></label></div>
+<h3 id="vm-name"></h3><p id="vm-blurb"></p>
+<div class="nums" id="vm-nums"></div>
+</div></div>
+<section><h2><span lang="es">La relatividad encoge unas capas y estira otras</span><span lang="en">Relativity shrinks some shells and stretches others</span></h2>
+<p lang="es">Radio medio de cada orbital con relatividad, comparado con el mismo cálculo sin ella. Toca una fila para verla arriba.</p><p lang="en">Mean radius of each orbital with relativity, compared with the same calculation without it. Tap a row to see it above.</p>
+<div class="dos"><div id="vm-cmp"></div>
+<div><h3 id="vm-radT"></h3><p lang="es" class="chico">Probabilidad de hallar al electrón a cada distancia del núcleo. Línea continua: con relatividad. Línea a rayas: sin ella.</p><p lang="en" class="chico">Probability of finding the electron at each distance from the nucleus. Solid line: with relativity. Dashed line: without it.</p><svg id="vm-rad" height="270" role="img" aria-label="Distribución radial del orbital elegido / Radial distribution of the chosen orbital"></svg>
+<h3 style="margin-top:36px"><span lang="es">Energía para arrancarle un electrón</span><span lang="en">Energy needed to remove one electron</span></h3><div id="vm-ie"></div></div></div></section>
+<section><h2><span lang="es">La luz que emite</span><span lang="en">The light it emits</span></h2>
+<p lang="es">Líneas del átomo neutro de mercurio entre 250 y 710 nm, medidas y no calculadas. Cada una es un electrón que baja de un nivel a otro. Las líneas punteadas son ultravioleta: el ojo no las ve.</p><p lang="en">Lines of the neutral mercury atom between 250 and 710 nm, measured and not calculated. Each one is an electron dropping from one level to another. The dotted lines are ultraviolet: the eye cannot see them.</p>
+<svg width="0" height="0" style="position:absolute;width:0" aria-hidden="true"><filter id="vm-borde" x="-2%" y="-10%" width="104%" height="120%"><feTurbulence type="fractalNoise" baseFrequency=".018 .03" numOctaves="3" seed="80"/><feDisplacementMap in="SourceGraphic" scale="16" xChannelSelector="R" yChannelSelector="G"/></filter></svg>
+<div id="vm-spec"></div>
+<div class="dos"><div><table id="vm-lines"><thead><tr><th><span lang="es">Línea</span><span lang="en">Line</span></th><th><span lang="es">Energía</span><span lang="en">Energy</span></th><th><span lang="es">Salto</span><span lang="en">Jump</span></th><th class="int"><span lang="es">Intensidad</span><span lang="en">Intensity</span></th></tr></thead><tbody></tbody></table>
+<div style="margin-top:14px"><p lang="es" class="chico">La intensidad es la escala relativa de NIST y sirve solo como guía.</p><p lang="en" class="chico">Intensity is the NIST relative scale and is only a guide.</p></div></div>
+<div><h3><span lang="es">Niveles del átomo</span><span lang="en">Levels of the atom</span></h3><p class="chico" id="vm-lvT"></p><svg id="vm-lev" height="430" role="img" aria-label="Diagrama de niveles de energía del mercurio / Energy level diagram of mercury"></svg></div></div></section>
+<section><h2><span lang="es">El metal a simple vista</span><span lang="en">The metal to the naked eye</span></h2>
+<p lang="es">Es un dibujo para dar idea de su aspecto, no una simulación. Los números sí son medidos.</p><p lang="en">This is a drawing to give an idea of how it looks, not a simulation. The numbers are measured.</p>
+<div class="gota"><canvas id="vm-drop" role="img" aria-label="Dibujo de gotas de mercurio líquido que se juntan / Drawing of drops of liquid mercury joining"></canvas></div>
+<div class="datos"><div><b>−38.8 °C</b><span lang="es">se funde</span><span lang="en">melts</span></div><div><b>356.6 °C</b><span lang="es">hierve</span><span lang="en">boils</span></div><div><b>13.53 g/cm³</b><span lang="es">densidad</span><span lang="en">density</span></div><div><b>1.32 Å</b><span lang="es">radio covalente</span><span lang="en">covalent radius</span></div><div><b>2.23 Å</b><span lang="es">radio sin enlace</span><span lang="en">non-bonded radius</span></div></div></section>
+<section><h2><span lang="es">Hazlo tú con ORCA</span><span lang="en">Do it yourself with ORCA</span></h2>
+<p lang="es">Al terminar un cálculo, ORCA deja un archivo <code>.gbw</code> con los orbitales. Este comando abre un menú para sacar de ahí orbitales y densidad:</p><p lang="en">When a calculation ends, ORCA leaves a <code>.gbw</code> file with the orbitals. This command opens a menu to extract orbitals and density from it:</p>
+<pre>orca_plot archivo.gbw -i</pre>
+<p lang="es">También puedes pedir los archivos en el input. ORCA numera desde 0, así que en el Hg neutro, con todos sus electrones y sin ECP, los orbitales ocupados van del 0 al 39 y el 6s es el 39.</p><p lang="en">You can also ask for the files in the input. ORCA counts from 0, so in neutral Hg, with all its electrons and no ECP, the occupied orbitals run from 0 to 39 and 6s is number 39.</p>
+<pre>%plots
+  Format Gaussian_Cube
+  MO("Hg-6s.cube", 39, 0);
+  ElDens("Hg-densidad.cube");
+end</pre>
+<p lang="es">Los <code>.cube</code> se abren con programas como UCSF Chimera, que menciona el <a href="https://www.faccts.de/docs/orca/6.1/manual/contents/utilitiesvisualization/plots.html">manual de ORCA 6.1</a>. El ejemplo sigue ese manual; todavía no se ha probado corriéndolo.</p><p lang="en">The <code>.cube</code> files open in programs such as UCSF Chimera, mentioned in the <a href="https://www.faccts.de/docs/orca/6.1/manual/contents/utilitiesvisualization/plots.html">ORCA 6.1 manual</a>. The example follows that manual; it has not been tested by running it yet.</p></section>
+<section><h2><span lang="es">De dónde sale cada cosa</span><span lang="en">Where everything comes from</span></h2>
+<p lang="es"><b>Calculado aquí:</b> orbitales Hartree-Fock con PySCF, base x2c-TZVPPall descontraída más funciones difusas. La versión relativista usa X2C escalar y núcleo finito. La energía para arrancar un electrón es la diferencia entre el Hg y el Hg⁺ con ese mismo método, que no incluye la correlación entre electrones; por eso queda por debajo de la medida. El 6p es el orbital vacío que ve un electrón alrededor del Hg⁺. No incluye el acoplamiento espín-órbita, que separa ³P₀, ³P₁ y ³P₂.</p><p lang="en"><b>Calculated here:</b> Hartree-Fock orbitals with PySCF, uncontracted x2c-TZVPPall basis plus diffuse functions. The relativistic version uses scalar X2C and a finite nucleus. The energy to remove an electron is the difference between Hg and Hg⁺ with that same method, which leaves out electron correlation; that is why it falls below the measured value. The 6p is the empty orbital an electron sees around Hg⁺. Spin-orbit coupling, which splits ³P₀, ³P₁ and ³P₂, is not included.</p>
+<p lang="es"><b>Medido:</b> <a href="https://physics.nist.gov/PhysRefData/Handbook/Tables/mercurytable2.htm">líneas</a> y <a href="https://pml.nist.gov/PhysRefData/Handbook/Tables/mercurytable5.htm">niveles</a> de NIST, y <a href="https://periodic-table.rsc.org/element/80/mercury">propiedades del metal</a> de la Royal Society of Chemistry.</p><p lang="en"><b>Measured:</b> <a href="https://physics.nist.gov/PhysRefData/Handbook/Tables/mercurytable2.htm">lines</a> and <a href="https://pml.nist.gov/PhysRefData/Handbook/Tables/mercurytable5.htm">levels</a> from NIST, and <a href="https://periodic-table.rsc.org/element/80/mercury">properties of the metal</a> from the Royal Society of Chemistry.</p>
+<div class="dl"><a href="mercurio/orbitales_hg.py" download><span lang="es">Descargar el programa</span><span lang="en">Download the program</span></a><a href="mercurio/orbitales_hg.csv" download><span lang="es">Descargar la tabla</span><span lang="en">Download the table</span></a></div>
+<div style="margin-top:24px"><p lang="es" class="chico">Texto y dibujos: <a href="#licencia">CC BY 4.0</a>; programa y datos calculados: <a href="#licencia">MIT</a>. Hecho con ayuda de Claude (Anthropic); <a href="#acerca">cómo se usó</a>.</p><p lang="en" class="chico">Text and drawings: <a href="#licencia">CC BY 4.0</a>; program and calculated data: <a href="#licencia">MIT</a>. Made with the help of Claude (Anthropic); <a href="#acerca">how it was used</a>.</p></div></section>
+</div></section>
+<!-- fin mercurio -->
+
 <section class="view" id="publicado"><div class="in">
 <h1><span lang="es">Todo lo que he publicado</span><span lang="en">Everything I have published</span></h1>
 <p lang="es">Reportes, comentarios, cambios propuestos y datos, en el sitio donde se discuten. Todos son de 2026.</p><p lang="en">Reports, comments, proposed changes and data, in the place where they are discussed. All are from 2026.</p>
@@ -1314,6 +1396,12 @@ rotulo();mide();sigue();
 })();
 </script>
 <!-- fin orbitales-js -->
+<!-- mercurio-js: el visor se carga solo al abrir su vista -->
+<script>
+{let puesto=false;const v=document.getElementById('ver-mercurio'),abre=()=>{if(puesto||v.hidden)return;puesto=true;for(const f of['orbitales-datos','ver']){const s=document.createElement('script');s.src=`mercurio/${f}.js?v=1`;s.async=false;document.body.append(s)}};
+addEventListener('hashchange',abre);abre()}
+</script>
+<!-- fin mercurio-js -->
 <script>try{if(!location.hash&&!sessionStorage.getItem('nacio')){document.documentElement.classList.add('nace');sessionStorage.setItem('nacio','1');setTimeout(()=>document.documentElement.classList.remove('nace'),6200)}}catch{}</script>
 </body>
 </html>
