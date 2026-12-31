@@ -12,7 +12,7 @@
 <meta property="og:site_name" content="GodUniverse">
 <meta name="description" content="Estudios y hallazgos de computación, química, bioquímica y física, abiertos y con datos para repetirlos.">
 <meta property="og:title" content="GodUniverse: la ciencia debería ser de todos">
-<meta property="og:image" content="https://bryancantero.github.io/portada.jpg">
+<meta property="og:image" content="https://bryancantero.github.io/portada-friso.jpg">
 <script>
 // Antes de pintar: claro por defecto, o el modo elegido con el botón.
 (()=>{const poner=()=>{let t;try{t=localStorage.getItem('tema')}catch{}document.documentElement.dataset.theme=t==='dark'?'dark':'light'};
@@ -84,8 +84,8 @@ footer{background:var(--k);color:#f4f1e4;font-size:15px;text-align:center}footer
 #publicado h1{margin-bottom:20px}@media(max-width:640px){th,td{min-width:88px}}.pub{border-top:2px solid var(--ink);padding-top:16px;margin-top:40px}.pub ul{list-style:none;padding:0;margin:14px 0 0}.pub li{display:grid;grid-template-columns:110px minmax(0,1fr);gap:4px 24px;padding-block:12px;border-top:1px solid var(--line)}.pub li small{color:var(--soft);font-size:15px}.pub li p{margin:2px 0 0;color:var(--soft);font-size:16px}
 @media(max-width:640px){.pub li{grid-template-columns:minmax(0,1fr)}}
 /* Portada con la figura centrada. Reemplaza TODAS las reglas anteriores de .top.home y .hero, también las que están dentro de @media */
-.top.home{--o:max(0px,108px - 9vw);--papel:#fdfaf0;--a:url(portada.webp);--m:url(portada-movil.webp);background:var(--papel) var(--a) 50% var(--o)/100% auto no-repeat;color:#17160f;text-shadow:none}
-:root[data-theme=dark] .top.home{--papel:#16150f;--a:url(portada-oscura.webp);--m:url(portada-oscura-movil.webp);color:#f4f1e4}
+.top.home{--o:max(0px,108px - 9vw);--papel:#fdfaf0;--a:none;--m:none;background:var(--papel) var(--a) 50% var(--o)/100% auto no-repeat;color:#17160f;text-shadow:none}
+:root[data-theme=dark] .top.home{--papel:#16150f;--a:none;--m:none;color:#f4f1e4}
 .top.home .in{position:relative;min-height:calc(56.25vw + var(--o))}
 .hero{position:absolute;inset:calc(37.5vw + var(--o)) calc(50% - 45vw) auto;text-align:center}
 .hero h1{font-size:clamp(34px,3.6vw,76px)}
@@ -110,10 +110,7 @@ nav{position:relative;z-index:1}
 .top.home{z-index:0}#inicio>.in>*{pointer-events:auto}#inicio>.in{position:relative;pointer-events:none;top:calc(-1*var(--alza));margin-bottom:calc(-1*var(--alza));--alza:clamp(0px,10vw - 32px,230px)}}
 #hgp[data-p="1"] .ve,#hgp[data-p="0"] .pa{display:none}
 @media(max-width:720px){.top.home .in{min-height:0}.hero{position:relative;inset:auto;padding-bottom:16px}#hg{top:-1.28vw;width:42.64vw;height:42.64vw;margin-left:-21.32vw}}
-.hero{z-index:0}#cielo{position:absolute;z-index:-1;left:50%;top:-37.5vw;margin-left:-50vw;width:100vw;height:56.25vw;overflow:hidden;pointer-events:none}
-#cielo i{position:absolute;background:var(--c) 50%/contain no-repeat;transform:rotate(var(--g,0deg));will-change:transform}:root[data-theme=dark] #cielo i{background-image:var(--d)}
-#cielo>:nth-child(1){left:27.050vw;top:20.250vw;width:12.700vw;height:12.700vw;--c:url(capas/mano-izq-pc.webp);--d:url(capas/mano-izq-pc-oscuro.webp)}#cielo>:nth-child(2){left:60.200vw;top:19.950vw;width:12.700vw;height:12.700vw;--c:url(capas/mano-der-pc.webp);--d:url(capas/mano-der-pc-oscuro.webp)}#cielo>:nth-child(3){left:8vw;top:8.500vw;width:16vw;height:16vw;--c:url(capas/galaxia1.webp);--d:url(capas/galaxia1-oscuro.webp)}#cielo>:nth-child(4){left:23.875vw;top:5.625vw;width:8.250vw;height:8.250vw;--c:url(capas/eclipse.webp);--d:url(capas/eclipse-oscuro.webp)}#cielo>:nth-child(5){left:2.375vw;top:25.375vw;width:8.250vw;height:8.250vw;--c:url(capas/pulsar.webp);--d:url(capas/pulsar-oscuro.webp)}#cielo>:nth-child(6){left:82vw;top:3.250vw;width:12.500vw;height:12.500vw;--g:37deg;--c:url(capas/cometa.webp);--d:url(capas/cometa-oscuro.webp)}#cielo>:nth-child(7){left:77.750vw;top:14.250vw;width:13.500vw;height:13.500vw;--c:url(capas/galaxia2.webp);--d:url(capas/galaxia2-oscuro.webp)}#cielo>:nth-child(8){left:88.750vw;top:26.250vw;width:9.500vw;height:9.500vw;--c:url(capas/agujero.webp);--d:url(capas/agujero-oscuro.webp)}#cielo>:nth-child(9){left:29.600vw;top:18.850vw;width:1.300vw;height:1.300vw;--c:url(capas/luna1.webp);--d:url(capas/luna1-oscuro.webp)}#cielo>:nth-child(10){left:35.050vw;top:17.250vw;width:0.700vw;height:0.700vw;--c:url(capas/luna3.webp);--d:url(capas/luna3-oscuro.webp)}#cielo>:nth-child(11){left:68.900vw;top:17.600vw;width:1.400vw;height:1.400vw;--c:url(capas/luna2.webp);--d:url(capas/luna2-oscuro.webp)}#cielo>:nth-child(12){left:11.250vw;top:24vw;width:1vw;height:1vw;--c:url(capas/luna2.webp);--d:url(capas/luna2-oscuro.webp)}#cielo>:nth-child(13){left:20.650vw;top:31.650vw;width:0.700vw;height:0.700vw;--c:url(capas/luna3.webp);--d:url(capas/luna3-oscuro.webp)}#cielo>:nth-child(14){left:81.850vw;top:29.850vw;width:1.300vw;height:1.300vw;--c:url(capas/luna1.webp);--d:url(capas/luna1-oscuro.webp)}#cielo>:nth-child(15){left:95.150vw;top:17.650vw;width:0.700vw;height:0.700vw;--c:url(capas/luna3.webp);--d:url(capas/luna3-oscuro.webp)}#cielo>:nth-child(16){left:4.450vw;top:12.200vw;width:0.600vw;height:0.600vw;--c:url(capas/luna1.webp);--d:url(capas/luna1-oscuro.webp)}
-@media(max-width:720px){#cielo{top:0;height:110vw}#cielo>:nth-child(1){left:0.500vw;top:38vw;width:27.400vw;height:27.400vw;--c:url(capas/mano-izq-movil.webp);--d:url(capas/mano-izq-movil-oscuro.webp)}#cielo>:nth-child(2){left:72vw;top:37.500vw;width:27.400vw;height:27.400vw;--c:url(capas/mano-der-movil.webp);--d:url(capas/mano-der-movil-oscuro.webp)}#cielo>:nth-child(3){left:2.500vw;top:4vw;width:20vw;height:20vw;--c:url(capas/galaxia1.webp);--d:url(capas/galaxia1-oscuro.webp)}#cielo>:nth-child(4){left:4.500vw;top:25.500vw;width:12vw;height:12vw;--c:url(capas/eclipse.webp);--d:url(capas/eclipse-oscuro.webp)}#cielo>:nth-child(5){display:none}#cielo>:nth-child(6){left:82vw;top:23.500vw;width:15vw;height:15vw;--g:57deg;--c:url(capas/cometa.webp);--d:url(capas/cometa-oscuro.webp)}#cielo>:nth-child(7){left:79.250vw;top:4.250vw;width:17.500vw;height:17.500vw;--c:url(capas/galaxia2.webp);--d:url(capas/galaxia2-oscuro.webp)}#cielo>:nth-child(8){display:none}#cielo>:nth-child(9){left:23.500vw;top:5vw;width:2vw;height:2vw;--c:url(capas/luna1.webp);--d:url(capas/luna1-oscuro.webp)}#cielo>:nth-child(10){left:21.900vw;top:25.600vw;width:1.200vw;height:1.200vw;--c:url(capas/luna3.webp);--d:url(capas/luna3-oscuro.webp)}#cielo>:nth-child(11){left:76.100vw;top:5.100vw;width:1.800vw;height:1.800vw;--c:url(capas/luna2.webp);--d:url(capas/luna2-oscuro.webp)}#cielo>:nth-child(12){display:none}#cielo>:nth-child(13){left:94.900vw;top:21.900vw;width:1.200vw;height:1.200vw;--c:url(capas/luna3.webp);--d:url(capas/luna3-oscuro.webp)}#cielo>:nth-child(14){display:none}#cielo>:nth-child(15){display:none}#cielo>:nth-child(16){display:none}}
+.hero{z-index:0}
 /* fin orbitales-css */
 </style>
 <style>
@@ -249,6 +246,70 @@ var(--c3) 50% calc(13160px - var(--s)/2)/var(--s) auto no-repeat}
 #ver-mercurio{--c1:var(--planetaria);--c2:var(--supernova);--c3:var(--galaxia);--c4:var(--pulsar);--c5:var(--cometa);--c6:var(--nebulosa);--c7:var(--eclipse)}
 /* fin mercurio-css */
 </style>
+<style>
+/* ===== Portada nueva: el universo desde la nada. Va al final ===== */
+.top.home,:root[data-theme=dark] .top.home{background:none;color:var(--ink)}
+.top.home .in{min-height:0}
+#cielo{display:none}
+#hg{position:absolute;pointer-events:none;margin:0}
+
+.top.home{--a:url(universo/friso.webp);--papel:#fdfaf0;background:var(--papel) var(--a) 50% 0/100% auto no-repeat}
+:root[data-theme=dark] .top.home{--a:url(universo/friso-oscuro.webp);--papel:#16150f;background:var(--papel) var(--a) 50% 0/100% auto no-repeat}
+.top.home .in{min-height:56.25vw}
+@media(min-width:721px) and (max-width:1240px){.top.home,:root[data-theme=dark] .top.home{background:linear-gradient(var(--papel) 48px,transparent 92px),var(--papel) var(--a) 50% 0/100% auto no-repeat}}
+@property --fx{syntax:"<percentage>";inherits:true;initial-value:110%}
+@keyframes sale{from{opacity:0}}@keyframes brota{0%{--fx:-12%}9%,24%{--fx:19%}100%{--fx:110%}}
+@media(prefers-reduced-motion:no-preference){.nace .top.home{animation:brota 5.2s .3s both cubic-bezier(.3,0,.5,1)}.nace .hero h1{animation:sale .9s .7s both}.nace .hero p,.nace .hero .hgl{animation:sale .9s 1.3s both}.nace nav{animation:sale .9s 1.7s both}.nace #hg{animation:sale 1.4s 3.9s both}
+.nace .top.home,:root.nace[data-theme=dark] .top.home{background:linear-gradient(90deg,transparent var(--fx),var(--papel) calc(var(--fx) + 9%)),var(--papel) var(--a) 50% 0/100% auto no-repeat}}
+.hero{position:absolute;inset:16.4vw auto auto 5.5vw;left:calc(50% - 44.5vw);width:29vw;text-align:left}
+.hero h1{font-size:4.8vw;line-height:.958}.hero h1 [lang=es]{width:6em}.hero h1 [lang=en]{font-size:.8em;width:6.6em}html[data-l=es] .hero h1 [lang=es],html[data-l=en] .hero h1 [lang=en]{display:block}
+.hero p{font-size:max(15px,1.2vw);margin:2.6vw 0 0;max-width:21.5vw;text-wrap:wrap}
+#inicio>.in{--alza:0px!important}
+.top.home #hg{display:block;left:calc(50% - 50vw + 60.25vw);top:22.25vw;width:14vw;height:14vw}.top:not(.home) #hg{display:none}
+.hero .hgl{justify-content:flex-start;flex-wrap:wrap;margin-top:1vw;font-size:15px;max-width:22vw}.hero .hgl>:first-child{flex-basis:100%}.hero .hgl b{min-width:0}
+@media(max-width:720px){.top.home,:root[data-theme=dark] .top.home{background:var(--papel)}
+:root.nace .top.home,:root.nace[data-theme=dark] .top.home{background:var(--papel)}
+.top.home{--a:url(universo/friso-movil.webp)}:root[data-theme=dark] .top.home{--a:url(universo/friso-movil-oscuro.webp)}
+.hero{position:relative;inset:auto;left:auto;width:auto;margin-inline:calc(50% - 50vw);padding:8vw 5vw 0;text-align:center;display:block}
+.hero h1{font-size:clamp(34px,10vw,60px);line-height:1.04}.hero h1 [lang]{width:auto!important;font-size:1em!important}.hero p{font-size:18px;max-width:none;margin-top:14px}
+.hero .hgl{max-width:none;justify-content:center;margin-top:8px}.hero .hgl>:first-child{text-align:center}
+.top.home .in{padding-bottom:128vw}.top.home .in::after{content:"";position:absolute;left:calc(50% - 50vw);width:100vw;bottom:0;height:125vw;background:linear-gradient(transparent var(--fx),var(--papel) calc(var(--fx) + 9%)),var(--a) 50% 0/100% auto no-repeat;z-index:-1}
+.top.home #hg{left:calc(50% - 20vw);top:auto;bottom:46vw;width:40vw;height:40vw;margin:0}}
+/* ===== caos en pantallas sin margen: cada fenomeno cae en un hueco del texto, con tamano, giro y lado distintos ===== */
+@media screen and (max-width:1359px){
+#inicio{overflow-x:clip;--l1:url(capas/luna1.webp);--l2:url(capas/luna2.webp);--l3:url(capas/luna3.webp)}
+:root[data-theme=dark] #inicio{--l1:url(capas/luna1-oscuro.webp);--l2:url(capas/luna2-oscuro.webp);--l3:url(capas/luna3-oscuro.webp)}
+#inicio .g+.g::before{margin-inline:calc(50% - 50vw);width:100vw;background-repeat:no-repeat}
+#inicio #bioquimica::before{height:250px;margin-top:-34px;background-image:var(--colision),var(--eclipse),var(--l1);background-size:290px,118px,22px;background-position:-52px 60%,calc(50% + 120px) 6%,calc(50% + 62px) 92%}
+#inicio #fitoquimica::before{height:176px;margin-top:-20px;background-image:var(--cumulo),var(--l3),var(--l2);background-size:200px,30px,17px;background-position:calc(50% + 74px) 40%,16% 78%,31% 24%}
+#inicio::after{height:210px;background:var(--pulsar) calc(50% - 96px) 0/205px no-repeat,var(--l2) calc(50% + 62px) 70%/24px no-repeat,var(--galaxia) calc(50% + 150px) 96%/120px no-repeat}
+}
+@media screen and (max-width:860px){
+#inicio .row{position:relative}
+#inicio .row::after,#inicio .row::before{position:absolute;z-index:-1;pointer-events:none;width:var(--t);height:var(--t);background:var(--f) 50%/contain no-repeat}
+#fisica .row:nth-child(4)::after{content:"";--f:var(--agujero);--t:200px;right:-72px;top:-28px;transform:rotate(-4deg)}
+#fisica .row:nth-child(5)::after{content:"";--f:var(--galaxia);--t:112px;right:10%;top:28px;transform:rotate(38deg)}
+#fisica .row:nth-child(5)::before{content:"";--f:var(--l3);--t:24px;left:49%;top:34px}
+#fisica .row:nth-child(6)::after{content:"";--f:var(--cometa);--t:172px;right:2px;top:0;transform:rotate(14deg)}
+#fisica .row:nth-child(7)::before{content:"";--f:var(--l1);--t:21px;left:64%;top:66px}
+#bioquimica .row::after{content:"";--f:var(--planetaria);--t:116px;right:-44px;top:-4px;transform:rotate(24deg)}
+#fitoquimica .row:nth-last-child(2)::after{content:"";--f:var(--l2);--t:28px;right:22%;top:58px}
+#fitoquimica .row:last-child::after{content:"";--f:var(--nebulosa);--t:130px;right:-14px;top:6px;transform:rotate(-17deg)}
+}
+/* aire medio y mejor reparto en el telefono: el numero va al lado de su explicacion */
+@media screen and (max-width:860px){
+#inicio .in{padding-inline:max(22px,4vw)}
+#inicio .g+.g{margin-top:78px}#inicio .g .sec{margin-bottom:12px}#inicio .intro{margin-bottom:32px;line-height:1.55}
+#inicio .row{padding-block:46px 42px;row-gap:18px}#inicio .row p{margin-top:12px;line-height:1.6}#inicio .row small{line-height:1.65}
+#inicio .row .k{display:flex;align-items:center;gap:14px;margin-top:4px;line-height:1.45}#inicio .row b.big{flex:none;min-width:112px}#inicio .row .k span{flex:0 1 330px}
+#inicio .jardin{gap:34px 14px;margin-block:12px 58px}#inicio .areas{gap:12px 8px;padding-top:12px;margin-bottom:48px}
+#inicio .more{margin-top:32px}
+#inicio #bioquimica::before{height:272px;margin-bottom:30px}#inicio #fitoquimica::before{height:192px;margin-bottom:34px}#inicio::after{height:225px;margin-top:30px}
+}
+@media(max-width:560px){.menu{max-width:300px;margin-inline:auto}}
+@media(max-width:720px){.hero p{line-height:1.55;margin-top:18px}.hero .hgl{margin-top:18px;row-gap:10px}.top.home .in{padding-bottom:132vw}}
+@media screen and (max-width:560px){#inicio .jardin{position:relative}#inicio .jardin::after{content:"";position:absolute;z-index:-1;pointer-events:none;right:-36px;bottom:-40px;width:222px;height:228px;background:var(--supernova) 50%/contain no-repeat;transform:rotate(20deg)}}
+</style>
 </head>
 <body>
 <div class="top" id="top"><div class="in">
@@ -263,16 +324,16 @@ var(--c3) 50% calc(13160px - var(--s)/2)/var(--s) auto no-repeat}
 </div>
 <div class="ops"><button id="tema" type="button"><span class="aosc"><span lang="es"><i>Modo </i>oscuro</span><span lang="en">Dark<i> mode</i></span></span><span class="acla"><span lang="es"><i>Modo </i>claro</span><span lang="en">Light<i> mode</i></span></span></button><button id="lang" type="button"><span lang="es">English</span><span lang="en">Español</span></button></div>
 </nav>
+<canvas id="hg" width="2" height="2" aria-hidden="true"></canvas>
 <div class="hero" id="hero">
 <h1><span lang="es">La ciencia debería ser de todos</span><span lang="en">Science should belong to everyone</span></h1>
 <p lang="es">Estudios y hallazgos de computación, química, bioquímica y física: qué medí, cómo repetirlo y qué falta por saber.</p>
 <p lang="en">Studies and findings in computing, chemistry, biochemistry and physics: what I measured, how to repeat it and what is still unknown.</p>
 <!-- orbitales -->
-<div id="cielo" aria-hidden="true"><i data-m="mano"></i><i data-m="mano"></i><i data-m="galaxia" data-g="-28"></i><i data-m="eclipse"></i><i data-m="pulsar"></i><i data-m="cometa"></i><i data-m="galaxia" data-g="25"></i><i data-m="agujero"></i><i data-m="luna"></i><i data-m="luna"></i><i data-m="luna"></i><i data-m="lejos"></i><i data-m="lejos"></i><i data-m="lejos"></i><i data-m="lejos"></i><i data-m="lejos"></i></div>
-<canvas id="hg" width="2" height="2" aria-hidden="true"></canvas>
 <div class="hgl"><span><b id="hgn" translate="no">5d</b> <span lang="es">orbital del mercurio (Hg)</span><span lang="en">orbital of mercury (Hg)</span></span>
 <button id="hgp" type="button" data-p="1"><span class="pa"><span lang="es">Pausar</span><span lang="en">Pause</span></span><span class="ve"><span lang="es">▶ Animar</span><span lang="en">▶ Play</span></span></button>
-<a href="#orbitales"><span lang="es">Cómo se calcularon</span><span lang="en">How they were calculated</span></a></div>
+<a href="#orbitales"><span lang="es">Cómo se calcularon</span><span lang="en">How they were calculated</span></a></div><div id="cielo" aria-hidden="true"></div>
+
 <!-- fin orbitales -->
 </div>
 </div></div>
@@ -1214,8 +1275,8 @@ end</pre>
 <p lang="es">Esta es una página personal. No representa a ninguna universidad ni empresa, ni a AMD, GROMACS, Amber o Vina-GPU.</p><p lang="en">This is a personal page. It does not represent any university or company, nor AMD, GROMACS, Amber or Vina-GPU.</p>
 <!-- orbitales-info -->
 <h2 id="orbitales"><span lang="es">Los orbitales de la portada</span><span lang="en">The orbitals on the cover</span></h2>
-<p lang="es">La nube que gira en el lugar de la cabeza muestra los 13 orbitales externos del mercurio, de configuración [Xe] 4f<sup>14</sup> 5d<sup>10</sup> 6s<sup>2</sup>: uno 6s, cinco 5d y siete 4f. Cada punto es una posición tomada al azar según la probabilidad de encontrar allí al electrón, dentro de la esfera que reúne el 90 %. Los dos colores son los dos signos de la función de onda.</p>
-<p lang="en">The cloud turning in place of the head shows the 13 outer orbitals of mercury, with configuration [Xe] 4f<sup>14</sup> 5d<sup>10</sup> 6s<sup>2</sup>: one 6s, five 5d and seven 4f. Each point is a position drawn at random according to the probability of finding the electron there, within the sphere that holds 90%. The two colours are the two signs of the wave function.</p>
+<p lang="es">La nube que gira en la portada muestra los 13 orbitales externos del mercurio, de configuración [Xe] 4f<sup>14</sup> 5d<sup>10</sup> 6s<sup>2</sup>: uno 6s, cinco 5d y siete 4f. Cada punto es una posición tomada al azar según la probabilidad de encontrar allí al electrón, dentro de la esfera que reúne el 90 %. Los dos colores son los dos signos de la función de onda.</p>
+<p lang="en">The cloud turning on the cover shows the 13 outer orbitals of mercury, with configuration [Xe] 4f<sup>14</sup> 5d<sup>10</sup> 6s<sup>2</sup>: one 6s, five 5d and seven 4f. Each point is a position drawn at random according to the probability of finding the electron there, within the sphere that holds 90%. The two colours are the two signs of the wave function.</p>
 <p lang="es">Las formas salen de un cálculo Hartree-Fock del átomo con todos sus electrones, hecho en PySCF con la base x2c-QZVPall y relatividad escalar (X2C). No incluye el acoplamiento espín-órbita ni la correlación electrónica. El radio medio es de 151 pm en 6s, 78 pm en 5d y 25 pm en 4f; aquí cada uno se amplía hasta un tamaño parecido para poder verlo. El giro y el paso de un orbital a otro son solo de la animación: el átomo no se mueve así.</p>
 <p lang="en">The shapes come from an all-electron Hartree-Fock calculation of the atom, done in PySCF with the x2c-QZVPall basis and scalar relativity (X2C). It leaves out spin-orbit coupling and electron correlation. The mean radius is 151 pm for 6s, 78 pm for 5d and 25 pm for 4f; here each one is enlarged to a similar size so it can be seen. The turning and the change from one orbital to the next belong to the animation only: the atom does not move like that.</p>
 <!-- fin orbitales-info -->
@@ -1264,7 +1325,8 @@ addEventListener('hashchange',show);show(true);
 addEventListener('load',()=>{if(location.hash)show()});
 }
 </script>
-<style>[hidden]{display:none!important}</style>
+<style>[hidden]{display:none!important}</style><script>try{if(!location.hash&&!sessionStorage.getItem('nacio')){document.documentElement.classList.add('nace');sessionStorage.setItem('nacio','1');setTimeout(()=>document.documentElement.classList.remove('nace'),6200)}}catch{}</script>
+
 <!-- orbitales-js -->
 <script>
 // Orbitales externos del mercurio, [Xe] 4f14 5d10 6s2. Cada punto es una posición tomada al azar según |ψ|².
@@ -1286,7 +1348,7 @@ a.set([x*r,y*r,z*r,sg],n++*4)}return a})());
 const fase=new Float32Array(N).map(az);
 // Silueta del cuerpo: lo que queda detrás se oculta; lo que pasa delante se pinta en claro. En el cuello es gradual.
 let sil=null;const im=new Image;im.onload=()=>{const c=document.createElement('canvas');c.width=c.height=208;const h=c.getContext('2d',{willReadFrequently:true});h.drawImage(im,0,0);const d=h.getImageData(0,0,208,208).data;sil=new Uint8Array(43264).map((_,i)=>d[i*4]);pinta()};
-im.src='data:image/png;base64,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';
+im.src='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAANAAAADQCAAAAABTz7CoAAAAQUlEQVR4nO3BMQEAAADCoPVPbQwfoAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAL4GqdAAAYyzCOwAAAAASUVORK5CYII=';
 const gota=(c,r)=>{const s=document.createElement('canvas');s.width=s.height=32;const h=s.getContext('2d'),d=h.createRadialGradient(16,16,0,16,16,16);d.addColorStop(0,c);d.addColorStop(r,c);d.addColorStop(1,c.replace(/[\d.]+\)$/,'0)'));h.fillStyle=d;h.fillRect(0,0,32,32);return s};
 const juego=l=>l.map(c=>[gota(`rgba(${c},.95)`,.55),gota(`rgba(${c},.085)`,.05)]);
 // orden: − y + sobre el papel, − y + sobre la figura
@@ -1340,5 +1402,6 @@ rotulo();mide();sigue();
 addEventListener('hashchange',abre);abre()}
 </script>
 <!-- fin mercurio-js -->
+<script>try{if(!location.hash&&!sessionStorage.getItem('nacio')){document.documentElement.classList.add('nace');sessionStorage.setItem('nacio','1');setTimeout(()=>document.documentElement.classList.remove('nace'),6200)}}catch{}</script>
 </body>
 </html>
