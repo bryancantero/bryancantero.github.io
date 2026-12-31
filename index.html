@@ -12,7 +12,7 @@
 <meta property="og:site_name" content="GodUniverse">
 <meta name="description" content="Estudios y hallazgos de computación, química, bioquímica y física, abiertos y con datos para repetirlos.">
 <meta property="og:title" content="GodUniverse: la ciencia debería ser de todos">
-<meta property="og:image" content="https://bryancantero.github.io/portada-friso.jpg">
+<meta property="og:image" content="https://bryancantero.github.io/portada-friso-2.jpg">
 <script>
 // Antes de pintar: claro por defecto, o el modo elegido con el botón.
 (()=>{const poner=()=>{let t;try{t=localStorage.getItem('tema')}catch{}document.documentElement.dataset.theme=t==='dark'?'dark':'light'};
@@ -96,22 +96,16 @@ footer{background:var(--k);color:#f4f1e4;font-size:15px;text-align:center}footer
 .hero{position:static;margin-inline:calc(50% - 50vw);padding:102vw max(16px,4vw) 40px;background:var(--m) 50% 0/100% auto no-repeat}
 .hero p{font-size:18px}
 }
-/* orbitales-css */
+/* portada */
 nav{position:relative;z-index:1}
 .top.home{--o:max(14px,150px - 9vw)}
-#hg{position:absolute;left:50%;top:-35.5vw;width:19.76vw;height:19.76vw;margin-left:-9.88vw;pointer-events:none}
 .top.home .in{min-height:max(calc(56.25vw + var(--o)),calc(37.5vw + var(--o) + 200px))}
-.hgl{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:0 18px;margin-top:22px;font-size:17px}.hgl>:first-child{flex-basis:100%}.hgl sub{font-size:.8em;line-height:0}
-.hgl button,.hgl a{min-height:44px;display:inline-flex;align-items:center;font:inherit;color:inherit;background:none;border:0;padding:0;cursor:pointer;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}.hgl button:hover,.hgl a:hover{text-decoration-thickness:3px}
-#hgp[data-p="0"]{background:var(--y);color:var(--k);font-weight:700;padding:0 14px;text-decoration:none}
-/* Una sola fila: el hueco reservado para el nombre queda fuera, a la izquierda, y nada salta al cambiar de orbital */
-@media(min-width:721px){.hgl{flex-wrap:nowrap;margin-top:6px}.hgl>:first-child{flex-basis:auto}.hgl b{display:inline-block;min-width:5.4em;text-align:right}
+@media(min-width:721px){
 /* Sube los filtros sobre la parte vacia de la portada, sin mover la pintura de los margenes */
 .top.home{z-index:0}#inicio>.in>*{pointer-events:auto}#inicio>.in{position:relative;pointer-events:none;top:calc(-1*var(--alza));margin-bottom:calc(-1*var(--alza));--alza:clamp(0px,10vw - 32px,230px)}}
-#hgp[data-p="1"] .ve,#hgp[data-p="0"] .pa{display:none}
-@media(max-width:720px){.top.home .in{min-height:0}.hero{position:relative;inset:auto;padding-bottom:16px}#hg{top:-1.28vw;width:42.64vw;height:42.64vw;margin-left:-21.32vw}}
+@media(max-width:720px){.top.home .in{min-height:0}.hero{position:relative;inset:auto;padding-bottom:16px}}
 .hero{z-index:0}
-/* fin orbitales-css */
+/* fin portada */
 </style>
 <style>
 /* ===== Acuarela en toda la página. Va al final del estilo, después de la portada ===== */
@@ -250,31 +244,26 @@ var(--c3) 50% calc(13160px - var(--s)/2)/var(--s) auto no-repeat}
 /* ===== Portada nueva: el universo desde la nada. Va al final ===== */
 .top.home,:root[data-theme=dark] .top.home{background:none;color:var(--ink)}
 .top.home .in{min-height:0}
-#cielo{display:none}
-#hg{position:absolute;pointer-events:none;margin:0}
 
-.top.home{--a:url(universo/friso.webp);--papel:#fdfaf0;background:var(--papel) var(--a) 50% 0/100% auto no-repeat}
-:root[data-theme=dark] .top.home{--a:url(universo/friso-oscuro.webp);--papel:#16150f;background:var(--papel) var(--a) 50% 0/100% auto no-repeat}
+.top.home{--a:url(universo/friso-2.webp);--papel:#fdfaf0;background:var(--papel) var(--a) 50% 0/100% auto no-repeat}
+:root[data-theme=dark] .top.home{--a:url(universo/friso-oscuro-2.webp);--papel:#16150f;background:var(--papel) var(--a) 50% 0/100% auto no-repeat}
 .top.home .in{min-height:56.25vw}
 @media(min-width:721px) and (max-width:1240px){.top.home,:root[data-theme=dark] .top.home{background:linear-gradient(var(--papel) 48px,transparent 92px),var(--papel) var(--a) 50% 0/100% auto no-repeat}}
 @property --fx{syntax:"<percentage>";inherits:true;initial-value:110%}
 @keyframes sale{from{opacity:0}}@keyframes brota{0%{--fx:-12%}9%,24%{--fx:19%}100%{--fx:110%}}
-@media(prefers-reduced-motion:no-preference){.nace .top.home{animation:brota 5.2s .3s both cubic-bezier(.3,0,.5,1)}.nace .hero h1{animation:sale .9s .7s both}.nace .hero p,.nace .hero .hgl{animation:sale .9s 1.3s both}.nace nav{animation:sale .9s 1.7s both}.nace #hg{animation:sale 1.4s 3.9s both}
+@media(prefers-reduced-motion:no-preference){.nace .top.home{animation:brota 5.2s .3s both cubic-bezier(.3,0,.5,1)}.nace .hero h1{animation:sale .9s .7s both}.nace .hero p{animation:sale .9s 1.3s both}.nace nav{animation:sale .9s 1.7s both}
 .nace .top.home,:root.nace[data-theme=dark] .top.home{background:linear-gradient(90deg,transparent var(--fx),var(--papel) calc(var(--fx) + 9%)),var(--papel) var(--a) 50% 0/100% auto no-repeat}}
+@media(min-width:721px) and (max-width:1240px){:root.nace .top.home,:root.nace[data-theme=dark] .top.home{background:linear-gradient(var(--papel) 48px,transparent 92px),linear-gradient(90deg,transparent var(--fx),var(--papel) calc(var(--fx) + 9%)),var(--papel) var(--a) 50% 0/100% auto no-repeat}}
 .hero{position:absolute;inset:16.4vw auto auto 5.5vw;left:calc(50% - 44.5vw);width:29vw;text-align:left}
 .hero h1{font-size:4.8vw;line-height:.958}.hero h1 [lang=es]{width:6em}.hero h1 [lang=en]{font-size:.8em;width:6.6em}html[data-l=es] .hero h1 [lang=es],html[data-l=en] .hero h1 [lang=en]{display:block}
 .hero p{font-size:max(15px,1.2vw);margin:2.6vw 0 0;max-width:21.5vw;text-wrap:wrap}
 #inicio>.in{--alza:0px!important}
-.top.home #hg{display:block;left:calc(50% - 50vw + 60.25vw);top:22.25vw;width:14vw;height:14vw}.top:not(.home) #hg{display:none}
-.hero .hgl{justify-content:flex-start;flex-wrap:wrap;margin-top:1vw;font-size:15px;max-width:22vw}.hero .hgl>:first-child{flex-basis:100%}.hero .hgl b{min-width:0}
 @media(max-width:720px){.top.home,:root[data-theme=dark] .top.home{background:var(--papel)}
 :root.nace .top.home,:root.nace[data-theme=dark] .top.home{background:var(--papel)}
-.top.home{--a:url(universo/friso-movil.webp)}:root[data-theme=dark] .top.home{--a:url(universo/friso-movil-oscuro.webp)}
+.top.home{--a:url(universo/friso-movil-2.webp)}:root[data-theme=dark] .top.home{--a:url(universo/friso-movil-oscuro-2.webp)}
 .hero{position:relative;inset:auto;left:auto;width:auto;margin-inline:calc(50% - 50vw);padding:8vw 5vw 0;text-align:center;display:block}
 .hero h1{font-size:clamp(34px,10vw,60px);line-height:1.04}.hero h1 [lang]{width:auto!important;font-size:1em!important}.hero p{font-size:18px;max-width:none;margin-top:14px}
-.hero .hgl{max-width:none;justify-content:center;margin-top:8px}.hero .hgl>:first-child{text-align:center}
-.top.home .in{padding-bottom:128vw}.top.home .in::after{content:"";position:absolute;left:calc(50% - 50vw);width:100vw;bottom:0;height:125vw;background:linear-gradient(transparent var(--fx),var(--papel) calc(var(--fx) + 9%)),var(--a) 50% 0/100% auto no-repeat;z-index:-1}
-.top.home #hg{left:calc(50% - 20vw);top:auto;bottom:46vw;width:40vw;height:40vw;margin:0}}
+.top.home .in{padding-bottom:128vw}.top.home .in::after{content:"";position:absolute;left:calc(50% - 50vw);width:100vw;bottom:0;height:125vw;background:linear-gradient(transparent var(--fx),var(--papel) calc(var(--fx) + 9%)),var(--a) 50% 0/100% auto no-repeat;z-index:-1}}
 /* ===== caos en pantallas sin margen: cada fenomeno cae en un hueco del texto, con tamano, giro y lado distintos ===== */
 @media screen and (max-width:1359px){
 #inicio{overflow-x:clip;--l1:url(capas/luna1.webp);--l2:url(capas/luna2.webp);--l3:url(capas/luna3.webp)}
@@ -307,7 +296,7 @@ var(--c3) 50% calc(13160px - var(--s)/2)/var(--s) auto no-repeat}
 #inicio #bioquimica::before{height:272px;margin-bottom:30px}#inicio #fitoquimica::before{height:192px;margin-bottom:34px}#inicio::after{height:225px;margin-top:30px}
 }
 @media(max-width:560px){.menu{max-width:300px;margin-inline:auto}}
-@media(max-width:720px){.hero p{line-height:1.55;margin-top:18px}.hero .hgl{margin-top:18px;row-gap:10px}.top.home .in{padding-bottom:132vw}}
+@media(max-width:720px){.hero p{line-height:1.55;margin-top:18px}.top.home .in{padding-bottom:132vw}}
 @media screen and (max-width:560px){#inicio .jardin{position:relative}#inicio .jardin::after{content:"";position:absolute;z-index:-1;pointer-events:none;right:-36px;bottom:-40px;width:222px;height:228px;background:var(--supernova) 50%/contain no-repeat;transform:rotate(20deg)}}
 </style>
 </head>
@@ -324,17 +313,10 @@ var(--c3) 50% calc(13160px - var(--s)/2)/var(--s) auto no-repeat}
 </div>
 <div class="ops"><button id="tema" type="button"><span class="aosc"><span lang="es"><i>Modo </i>oscuro</span><span lang="en">Dark<i> mode</i></span></span><span class="acla"><span lang="es"><i>Modo </i>claro</span><span lang="en">Light<i> mode</i></span></span></button><button id="lang" type="button"><span lang="es">English</span><span lang="en">Español</span></button></div>
 </nav>
-<canvas id="hg" width="2" height="2" aria-hidden="true"></canvas>
 <div class="hero" id="hero">
 <h1><span lang="es">La ciencia debería ser de todos</span><span lang="en">Science should belong to everyone</span></h1>
 <p lang="es">Estudios y hallazgos de computación, química, bioquímica y física: qué medí, cómo repetirlo y qué falta por saber.</p>
 <p lang="en">Studies and findings in computing, chemistry, biochemistry and physics: what I measured, how to repeat it and what is still unknown.</p>
-<!-- orbitales -->
-<div class="hgl"><span><b id="hgn" translate="no">5d</b> <span lang="es">orbital del mercurio (Hg)</span><span lang="en">orbital of mercury (Hg)</span></span>
-<button id="hgp" type="button" data-p="1"><span class="pa"><span lang="es">Pausar</span><span lang="en">Pause</span></span><span class="ve"><span lang="es">▶ Animar</span><span lang="en">▶ Play</span></span></button>
-<a href="#orbitales"><span lang="es">Cómo se calcularon</span><span lang="en">How they were calculated</span></a></div><div id="cielo" aria-hidden="true"></div>
-
-<!-- fin orbitales -->
 </div>
 </div></div>
 
@@ -1273,13 +1255,6 @@ end</pre>
 <p lang="en">I work with the help of Claude (Anthropic) on test programs, analysis and writing. Claude is not an author. I review what is published and take responsibility for it.</p>
 <h2><span lang="es">Independencia</span><span lang="en">Independence</span></h2>
 <p lang="es">Esta es una página personal. No representa a ninguna universidad ni empresa, ni a AMD, GROMACS, Amber o Vina-GPU.</p><p lang="en">This is a personal page. It does not represent any university or company, nor AMD, GROMACS, Amber or Vina-GPU.</p>
-<!-- orbitales-info -->
-<h2 id="orbitales"><span lang="es">Los orbitales de la portada</span><span lang="en">The orbitals on the cover</span></h2>
-<p lang="es">La nube que gira en la portada muestra los 13 orbitales externos del mercurio, de configuración [Xe] 4f<sup>14</sup> 5d<sup>10</sup> 6s<sup>2</sup>: uno 6s, cinco 5d y siete 4f. Cada punto es una posición tomada al azar según la probabilidad de encontrar allí al electrón, dentro de la esfera que reúne el 90 %. Los dos colores son los dos signos de la función de onda.</p>
-<p lang="en">The cloud turning on the cover shows the 13 outer orbitals of mercury, with configuration [Xe] 4f<sup>14</sup> 5d<sup>10</sup> 6s<sup>2</sup>: one 6s, five 5d and seven 4f. Each point is a position drawn at random according to the probability of finding the electron there, within the sphere that holds 90%. The two colours are the two signs of the wave function.</p>
-<p lang="es">Las formas salen de un cálculo Hartree-Fock del átomo con todos sus electrones, hecho en PySCF con la base x2c-QZVPall y relatividad escalar (X2C). No incluye el acoplamiento espín-órbita ni la correlación electrónica. El radio medio es de 151 pm en 6s, 78 pm en 5d y 25 pm en 4f; aquí cada uno se amplía hasta un tamaño parecido para poder verlo. El giro y el paso de un orbital a otro son solo de la animación: el átomo no se mueve así.</p>
-<p lang="en">The shapes come from an all-electron Hartree-Fock calculation of the atom, done in PySCF with the x2c-QZVPall basis and scalar relativity (X2C). It leaves out spin-orbit coupling and electron correlation. The mean radius is 151 pm for 6s, 78 pm for 5d and 25 pm for 4f; here each one is enlarged to a similar size so it can be seen. The turning and the change from one orbital to the next belong to the animation only: the atom does not move like that.</p>
-<!-- fin orbitales-info -->
 <h2><span lang="es">Contacto</span><span lang="en">Contact</span></h2>
 <p><a href="mailto:bancanteroa@poligran.edu.co">bancanteroa@poligran.edu.co</a><br><a href="https://orcid.org/0009-0007-1744-562X" rel="me">ORCID 0009-0007-1744-562X</a><br><a href="https://github.com/bryancantero">github.com/bryancantero</a><br><a href="https://www.instagram.com/bryancantero_/">Instagram</a> · <a href="https://www.facebook.com/profile.php?id=61597249979306">Facebook</a></p>
 </div></section>
@@ -1327,75 +1302,6 @@ addEventListener('load',()=>{if(location.hash)show()});
 </script>
 <style>[hidden]{display:none!important}</style><script>try{if(!location.hash&&!sessionStorage.getItem('nacio')){document.documentElement.classList.add('nace');sessionStorage.setItem('nacio','1');setTimeout(()=>document.documentElement.classList.remove('nace'),6200)}}catch{}</script>
 
-<!-- orbitales-js -->
-<script>
-// Orbitales externos del mercurio, [Xe] 4f14 5d10 6s2. Cada punto es una posición tomada al azar según |ψ|².
-// RAD: radios (milésimas del máximo) en 64 cuantiles, de un cálculo Hartree-Fock relativista escalar; NOD: cuantiles donde ψ cambia de signo.
-(()=>{
-const RAD=[[60,159,197,315,343,361,376,389,400,411,421,430,439,448,457,465,473,481,489,497,504,512,520,527,535,543,550,558,565,573,581,589,597,605,613,621,629,638,646,655,664,673,683,692,702,712,722,733,744,756,767,780,792,806,820,835,850,867,885,904,924,947,971,999],[37,135,169,284,322,342,358,371,382,393,403,412,421,430,438,447,455,462,470,478,485,493,500,508,515,523,530,538,545,553,561,569,576,584,592,601,609,617,626,635,644,653,662,672,682,692,703,714,725,737,749,762,776,790,805,820,837,855,874,894,917,941,968,999],[144,212,242,264,281,297,311,323,335,347,357,367,377,387,396,406,415,423,432,441,449,458,466,475,483,492,500,509,517,526,534,543,552,561,570,579,588,597,607,617,626,636,647,657,668,679,691,702,715,727,740,754,768,783,799,815,832,851,870,892,915,940,968,999]],NOD=[[0.009, 0.043], [0.009, 0.047], []];
-const lista=[['6s','',0,()=>1,1],
-['5d','z²',1,(x,y,z)=>3*z*z-1,2],['5d','x²−y²',1,(x,y)=>x*x-y*y,1],['5d','xy',1,(x,y)=>x*y,.5],['5d','xz',1,(x,y,z)=>x*z,.5],['5d','yz',1,(x,y,z)=>y*z,.5],
-['4f','z³',2,(x,y,z)=>5*z*z*z-3*z,2],['4f','xz²',2,(x,y,z)=>x*(5*z*z-1),1.378],['4f','yz²',2,(x,y,z)=>y*(5*z*z-1),1.378],['4f','xyz',2,(x,y,z)=>x*y*z,.19246],['4f','z(x²−y²)',2,(x,y,z)=>z*(x*x-y*y),.38491],['4f','x(x²−3y²)',2,(x,y)=>x*(x*x-3*y*y),1],['4f','y(3x²−y²)',2,(x,y)=>y*(3*x*x-y*y),1]];
-const cv=document.getElementById('hg'),g=cv.getContext('2d'),hero=document.getElementById('hero'),boton=document.getElementById('hgp'),nombre=document.getElementById('hgn');
-if(!g)return;
-const N=innerWidth>720?3400:2600,LADO=520,RMAX=[205,248,240],PASO=6500,CAMBIO=1700,raiz=document.documentElement;
-let sem=80;const az=()=>{sem=sem+0x6D2B79F5|0;let t=Math.imul(sem^sem>>>15,1|sem);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296};
-const nubes=[],nube=i=>nubes[i]||(nubes[i]=(()=>{const[,,k,f,mx]=lista[i],a=new Float32Array(N*4);
-for(let n=0;n<N;){const z=2*az()-1,p=6.283185*az(),s=Math.sqrt(1-z*z),x=s*Math.cos(p),y=s*Math.sin(p),v=f(x,y,z)/mx;if(az()>v*v)continue;
-const q=az(),u=q*63,j=Math.min(62,u|0),r=(RAD[k][j]+(RAD[k][j+1]-RAD[k][j])*(u-j))/999*RMAX[k];
-let sg=v<0?-1:1;for(const c of NOD[k])if(q>c)sg=-sg;
-a.set([x*r,y*r,z*r,sg],n++*4)}return a})());
-const fase=new Float32Array(N).map(az);
-// Silueta del cuerpo: lo que queda detrás se oculta; lo que pasa delante se pinta en claro. En el cuello es gradual.
-let sil=null;const im=new Image;im.onload=()=>{const c=document.createElement('canvas');c.width=c.height=208;const h=c.getContext('2d',{willReadFrequently:true});h.drawImage(im,0,0);const d=h.getImageData(0,0,208,208).data;sil=new Uint8Array(43264).map((_,i)=>d[i*4]);pinta()};
-im.src='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAANAAAADQCAAAAABTz7CoAAAAQUlEQVR4nO3BMQEAAADCoPVPbQwfoAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAL4GqdAAAYyzCOwAAAAASUVORK5CYII=';
-const gota=(c,r)=>{const s=document.createElement('canvas');s.width=s.height=32;const h=s.getContext('2d'),d=h.createRadialGradient(16,16,0,16,16,16);d.addColorStop(0,c);d.addColorStop(r,c);d.addColorStop(1,c.replace(/[\d.]+\)$/,'0)'));h.fillStyle=d;h.fillRect(0,0,32,32);return s};
-const juego=l=>l.map(c=>[gota(`rgba(${c},.95)`,.55),gota(`rgba(${c},.085)`,.05)]);
-// orden: − y + sobre el papel, − y + sobre la figura
-const tintas={light:juego(['20,18,16','200,4,56','255,240,190','255,96,138']),dark:juego(['250,246,228','240,34,86','250,246,228','255,86,130'])};
-// Con las animaciones desactivadas en el sistema empieza quieta; lo que se elija con el botón se recuerda.
-let guardado=null;try{guardado=localStorage.getItem('orbitales')}catch{}
-let t=PASO,antes=0,marcha=guardado?guardado==='1':!matchMedia('(prefers-reduced-motion:reduce)').matches,visible=true,pend=0,actual=-1;
-const pinta=()=>{if(!sil||hero.hidden)return;
-const px=Math.round(cv.clientWidth*Math.min(devicePixelRatio||1,2));if(!px)return;if(cv.width!==px)cv.width=cv.height=px;
-const e=px/LADO,i=Math.floor(t/PASO)%lista.length,w=t%PASO,A=nube(i),B=nube((i+1)%lista.length),m0=(w-(PASO-CAMBIO))/CAMBIO,ver=m0>.5?(i+1)%lista.length:i;
-if(ver!==actual){actual=ver;const[a,b]=lista[ver];nombre.innerHTML=a+(b?`<sub>${b}</sub>`:'')}
-const T=tintas[raiz.dataset.theme==='dark'?'dark':'light'],g1=t/11000*6.283185+.5,ci=Math.cos(1.05),si=Math.sin(1.05),c1=Math.cos(g1),s1=Math.sin(g1),ct=Math.cos(.42),st=Math.sin(.42),cr=Math.cos(-.2),sr=Math.sin(-.2);
-g.clearRect(0,0,px,px);
-for(let n=0;n<N;n++){const o=n*4;let x=A[o],y=A[o+1],z=A[o+2],s=A[o+3];
-if(m0>0){let m=Math.min(1,Math.max(0,m0*1.5-fase[n]*.5));m=m*m*(3-2*m);x+=(B[o]-x)*m;y+=(B[o+1]-y)*m;z+=(B[o+2]-z)*m;if(m>.5)s=B[o+3]}
-const yi=y*ci-z*si,zi=y*si+z*ci,X=x*c1-yi*s1,Y=x*s1+yi*c1,h=zi*ct-Y*st,d=zi*st+Y*ct, // el eje z del orbital va inclinado respecto al del giro, para que también se note en 5dz² y 4fz³; d<0 queda lejos
-u=X*cr-h*sr,v=-(X*sr+h*cr),mx=(u+260)*.4|0,my=(v+260)*.4|0,dentro=mx>=0&&my>=0&&mx<208&&my<208&&sil[my*208+mx]>20+215*fase[n];
-if(dentro&&d<0)continue;
-const tope=Math.min(1,Math.max(0,(v+cimaV)/34));if(!tope)continue;
-const prof=.72+.28*Math.max(-1,Math.min(1,d/200)),lav=n%3===0,k=lav?58:3.1+2.6*fase[n]*fase[n],q=k*prof*e,img=T[(dentro?2:0)+(s>0?1:0)][lav?1:0];
-g.globalAlpha=tope*(lav?1:.55+.45*prof);g.drawImage(img,(u+260)*e-q/2,(v+260)*e-q/2,q,q)}
-g.globalAlpha=1;cielo(g1)};
-// Los objetos de alrededor siguen el giro de la nube: los de lejos se mecen en arco, tres lunas dan la vuelta completa y las galaxias giran en su propio plano.
-const caja=document.getElementById('cielo'),capas=[...caja.children].map(el=>({el,m:el.dataset.m}));let U=1,movil=false;
-const cielo=a=>{for(const c of capas){if(!c.v)continue;let x=0,y=0,r='';
-if(c.m==='luna'){const f=a+c.k*2.094,R=movil?[215,58]:[262,66],p=R[0]*Math.cos(f),q=R[1]*Math.sin(f)+(movil?18:14);x=p*.985-q*.174-c.x;y=p*.174+q*.985-c.y}
-else{const A=c.A*(movil?.5:1);x=A*Math.sin(a+c.f);y=-A*.5*Math.cos(a+c.f);
-if(c.m==='galaxia')r=`rotate(${c.g}deg) scaleY(.5) rotate(${a*c.s}rad) scaleY(2) rotate(${-c.g}deg)`;
-else if(c.m==='cometa')r=`rotate(calc(var(--g) + ${Math.atan2(c.y+y,c.x+x)-Math.atan2(c.y,c.x)}rad))`;
-else if(c.s)r=`rotate(${Math.sin(a+c.f)*c.s}rad)`}
-c.el.style.transform=`translate(${x*U}px,${y*U}px) ${r}`}};
-const mideCielo=()=>{movil=innerWidth<=720;U=caja.clientWidth/(movil?1000:2000);let k=0;const P={galaxia:[30,.5],cometa:[46,0],eclipse:[34,.12],agujero:[24,.14],pulsar:[26,.5],mano:[8,.1],lejos:[44,0]};
-for(const c of capas){c.v=c.el.offsetWidth>0;if(!c.v)continue;c.x=(c.el.offsetLeft+c.el.offsetWidth/2)/U-(movil?500:1000);c.y=(c.el.offsetTop+c.el.offsetHeight/2)/U-(movil?200:238);c.f=Math.atan2(c.y,c.x);
-if(c.m==='luna')c.k=k++;else[c.A,c.s]=P[c.m];if(c.m==='galaxia'){c.g=+c.el.dataset.g;if(c.x>0)c.s=-c.s}}};
-let cimaV=0;const mide=()=>{mideCielo();const a=cv.getBoundingClientRect(),b=document.querySelector('nav').getBoundingClientRect();cimaV=a.width?(a.top+a.height/2-b.bottom+8)/a.width*LADO:0;pinta()};
-const cuadro=a=>{pend=0;if(!marcha||!visible||hero.hidden)return antes=0;
-if(!antes||a-antes>=31){t+=antes?Math.min(a-antes,100):0;antes=a;pinta()}pend=requestAnimationFrame(cuadro)};
-const sigue=()=>{if(!pend&&marcha&&visible&&!hero.hidden){antes=0;pend=requestAnimationFrame(cuadro)}};
-const rotulo=()=>{boton.dataset.p=marcha?'1':'0'};
-boton.addEventListener('click',()=>{marcha=!marcha;try{localStorage.setItem('orbitales',marcha?'1':'0')}catch{}rotulo();sigue()});
-if('IntersectionObserver'in window)new IntersectionObserver(l=>{visible=l[l.length-1].isIntersecting;sigue()}).observe(cv);
-new MutationObserver(()=>{pinta()}).observe(raiz,{attributes:true,attributeFilter:['data-theme']});
-addEventListener('resize',mide);addEventListener('hashchange',()=>requestAnimationFrame(()=>{mide();sigue()}));
-rotulo();mide();sigue();
-})();
-</script>
-<!-- fin orbitales-js -->
 <!-- mercurio-js: el visor se carga solo al abrir su vista -->
 <script>
 {let puesto=false;const v=document.getElementById('ver-mercurio'),abre=()=>{if(puesto||v.hidden)return;puesto=true;for(const f of['orbitales-datos','ver']){const s=document.createElement('script');s.src=`mercurio/${f}.js?v=1`;s.async=false;document.body.append(s)}};
