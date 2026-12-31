@@ -253,6 +253,7 @@ var(--c3) 50% calc(13160px - var(--s)/2)/var(--s) auto no-repeat}
 @keyframes sale{from{opacity:0}}@keyframes brota{0%{--fx:-12%}9%,24%{--fx:19%}100%{--fx:110%}}
 @media(prefers-reduced-motion:no-preference){.nace .top.home{animation:brota 5.2s .3s both cubic-bezier(.3,0,.5,1)}.nace .hero h1{animation:sale .9s .7s both}.nace .hero p{animation:sale .9s 1.3s both}.nace nav{animation:sale .9s 1.7s both}
 .nace .top.home,:root.nace[data-theme=dark] .top.home{background:linear-gradient(90deg,transparent var(--fx),var(--papel) calc(var(--fx) + 9%)),var(--papel) var(--a) 50% 0/100% auto no-repeat}}
+@media(min-width:721px) and (max-width:1240px){:root.nace .top.home,:root.nace[data-theme=dark] .top.home{background:linear-gradient(var(--papel) 48px,transparent 92px),linear-gradient(90deg,transparent var(--fx),var(--papel) calc(var(--fx) + 9%)),var(--papel) var(--a) 50% 0/100% auto no-repeat}}
 .hero{position:absolute;inset:16.4vw auto auto 5.5vw;left:calc(50% - 44.5vw);width:29vw;text-align:left}
 .hero h1{font-size:4.8vw;line-height:.958}.hero h1 [lang=es]{width:6em}.hero h1 [lang=en]{font-size:.8em;width:6.6em}html[data-l=es] .hero h1 [lang=es],html[data-l=en] .hero h1 [lang=en]{display:block}
 .hero p{font-size:max(15px,1.2vw);margin:2.6vw 0 0;max-width:21.5vw;text-wrap:wrap}
