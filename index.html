@@ -12,7 +12,7 @@
 <meta property="og:site_name" content="GodUniverse">
 <meta name="description" content="Estudios y hallazgos de computación, química, bioquímica y física, abiertos y con datos para repetirlos.">
 <meta property="og:title" content="GodUniverse: la ciencia debería ser de todos">
-<meta property="og:image" content="https://bryancantero.github.io/portada-friso-2.jpg">
+<meta property="og:image" content="https://bryancantero.github.io/portada-friso-3.jpg">
 <script>
 // Antes de pintar: claro por defecto, o el modo elegido con el botón.
 (()=>{const poner=()=>{let t;try{t=localStorage.getItem('tema')}catch{}document.documentElement.dataset.theme=t==='dark'?'dark':'light'};
@@ -246,8 +246,8 @@ var(--c3) 50% calc(13160px - var(--s)/2)/var(--s) auto no-repeat}
 .top.home,:root[data-theme=dark] .top.home{background:none;color:var(--ink)}
 .top.home .in{min-height:0}
 
-.top.home{--a:url(universo/friso-2.webp);--papel:#fdfaf0;background:var(--papel) var(--a) 50% 0/100% auto no-repeat}
-:root[data-theme=dark] .top.home{--a:url(universo/friso-oscuro-2.webp);--papel:#16150f;background:var(--papel) var(--a) 50% 0/100% auto no-repeat}
+.top.home{--a:url(universo/friso-3.webp);--papel:#fdfaf0;background:var(--papel) var(--a) 50% 0/100% auto no-repeat}
+:root[data-theme=dark] .top.home{--a:url(universo/friso-oscuro-3.webp);--papel:#16150f;background:var(--papel) var(--a) 50% 0/100% auto no-repeat}
 .top.home .in{min-height:56.25vw}
 @media(min-width:721px) and (max-width:1240px){.top.home,:root[data-theme=dark] .top.home{background:linear-gradient(var(--papel) 48px,transparent 92px),var(--papel) var(--a) 50% 0/100% auto no-repeat}}
 @property --fx{syntax:"<percentage>";inherits:true;initial-value:110%}
@@ -261,7 +261,7 @@ var(--c3) 50% calc(13160px - var(--s)/2)/var(--s) auto no-repeat}
 #inicio>.in{--alza:0px!important}
 @media(max-width:720px){.top.home,:root[data-theme=dark] .top.home{background:var(--papel)}
 :root.nace .top.home,:root.nace[data-theme=dark] .top.home{background:var(--papel)}
-.top.home{--a:url(universo/friso-movil-2.webp)}:root[data-theme=dark] .top.home{--a:url(universo/friso-movil-oscuro-2.webp)}
+.top.home{--a:url(universo/friso-movil-3.webp)}:root[data-theme=dark] .top.home{--a:url(universo/friso-movil-oscuro-3.webp)}
 .hero{position:relative;inset:auto;left:auto;width:auto;margin-inline:calc(50% - 50vw);padding:8vw 5vw 0;text-align:center;display:block}
 .hero h1{font-size:clamp(34px,10vw,60px);line-height:1.04}.hero h1 [lang]{width:auto!important;font-size:1em!important}.hero p{font-size:18px;max-width:none;margin-top:14px}
 .top.home .in{padding-bottom:128vw}.top.home .in::after{content:"";position:absolute;left:calc(50% - 50vw);width:100vw;bottom:0;height:125vw;background:linear-gradient(transparent var(--fx),var(--papel) calc(var(--fx) + 9%)),var(--a) 50% 0/100% auto no-repeat;z-index:-1}}
@@ -299,6 +299,13 @@ var(--c3) 50% calc(13160px - var(--s)/2)/var(--s) auto no-repeat}
 @media(max-width:560px){.menu{max-width:300px;margin-inline:auto}}
 @media(max-width:720px){.hero p{line-height:1.55;margin-top:18px}.top.home .in{padding-bottom:132vw}}
 @media screen and (max-width:560px){#inicio .jardin{position:relative}#inicio .jardin::after{content:"";position:absolute;z-index:-1;pointer-events:none;right:-36px;bottom:-40px;width:222px;height:228px;background:var(--supernova) 50%/contain no-repeat;transform:rotate(20deg)}}
+/* GodUniverse pintado: el nombre sigue siendo texto para lectores de pantalla y buscadores */
+nav .marca{font-size:0;width:258px;height:66px;margin:-6px 0 -6px -11px;background:url(universo/goduniverse.webp) 0/100% auto no-repeat}:root[data-theme=dark] nav .marca{background-image:url(universo/goduniverse-oscuro.webp)}
+@media(max-width:1060px){nav .marca{width:168px;height:43px}}@media(min-width:421px) and (max-width:940px){nav .marca{width:216px;height:55px}}@media(max-width:420px){nav .marca{font-size:0;width:168px;height:43px;margin-left:-8px}}@media(max-width:350px){nav .marca{width:140px;height:36px}}
+/* entre telefono y computadora el menu ocupa dos filas y el lema baja mas: papel limpio debajo */
+@media(min-width:721px) and (max-width:1000px){.top.home,:root[data-theme=dark] .top.home{background:linear-gradient(var(--papel) 104px,transparent 136px),linear-gradient(90deg,var(--papel) 27.5%,transparent 31%) 0 100%/100% 24% no-repeat,var(--papel) var(--a) 50% 0/100% auto no-repeat}
+:root.nace .top.home,:root.nace[data-theme=dark] .top.home{background:linear-gradient(var(--papel) 104px,transparent 136px),linear-gradient(90deg,var(--papel) 27.5%,transparent 31%) 0 100%/100% 24% no-repeat,linear-gradient(90deg,transparent var(--fx),var(--papel) calc(var(--fx) + 9%)),var(--papel) var(--a) 50% 0/100% auto no-repeat}}
+@media print{nav .marca{font-size:19px;background:none}}
 </style>
 </head>
 <body>
@@ -1308,25 +1315,27 @@ end</pre>
 <h2><span lang="es">Cómo citar</span><span lang="en">How to cite</span></h2>
 <p lang="es">Usa el enlace del DOI: apunta a una copia archivada que no cambia.</p><p lang="en">Use the DOI link: it points to an archived copy that does not change.</p>
 <div id="citas"></div>
+<h2><span lang="es">Autor</span><span lang="en">Author</span></h2>
+<p lang="es">Bryan Cantero, biólogo egresado de la Universidad de Sucre y estudiante de Ingeniería de Software en el Politécnico Grancolombiano. Hago este trabajo a título personal: no hablo en nombre de esas universidades, que no lo respaldan ni me dan un peso para hacerlo.</p><p lang="en">Bryan Cantero, biology graduate of Universidad de Sucre and Software Engineering student at Politécnico Grancolombiano. I do this work in a personal capacity: I do not speak for those universities, they do not endorse it, and they do not give me a single peso for it.</p>
 <h2><span lang="es">Correcciones</span><span lang="en">Corrections</span></h2>
 <p lang="es">Si un artículo tiene un error, la corrección aparece al principio, con su fecha. No se borra lo que decía antes sin avisar.</p><p lang="en">If an article has an error, the correction appears at the top with its date. Nothing it said before is removed without notice.</p>
 </div></section>
 
 <section class="view" id="acerca"><div class="in">
 <h1><span lang="es">Acerca de esta página</span><span lang="en">About this page</span></h1>
-<p lang="es">Soy Bryan Cantero, biólogo de la Universidad de Sucre y estudiante de Ingeniería de Software en el Politécnico Grancolombiano. Investigo por mi cuenta. Aquí publico mis estudios de computación, química, bioquímica y física, abiertos para que cualquiera los lea, los compruebe y los use. Los primeros tratan de dinámica molecular en tarjetas gráficas AMD con GROMACS y Amber.</p>
-<p lang="en">I am Bryan Cantero, a biologist from Universidad de Sucre and a Software Engineering student at Politécnico Grancolombiano. I do this research independently. Here I publish my studies in computing, chemistry, biochemistry and physics, open for anyone to read, check and use. The first ones are about molecular dynamics on AMD graphics cards with GROMACS and Amber.</p>
+<p lang="es">Soy Bryan Cantero, biólogo egresado de la Universidad de Sucre y estudiante de Ingeniería de Software en el Politécnico Grancolombiano. Investigo por mi cuenta. Aquí publico mis estudios de computación, química, bioquímica y física, abiertos para que cualquiera los lea, los compruebe y los use. Los primeros tratan de dinámica molecular en tarjetas gráficas AMD con GROMACS y Amber.</p>
+<p lang="en">I am Bryan Cantero, a biology graduate of Universidad de Sucre and a Software Engineering student at Politécnico Grancolombiano. I do this research independently. Here I publish my studies in computing, chemistry, biochemistry and physics, open for anyone to read, check and use. The first ones are about molecular dynamics on AMD graphics cards with GROMACS and Amber.</p>
 <h2><span lang="es">Uso de inteligencia artificial</span><span lang="en">Use of artificial intelligence</span></h2>
 <p lang="es">Trabajo con ayuda de Claude (Anthropic) en los programas de prueba, el análisis y la redacción. Claude no es autor. Yo reviso lo que se publica y respondo por ello.</p>
 <p lang="en">I work with the help of Claude (Anthropic) on test programs, analysis and writing. Claude is not an author. I review what is published and take responsibility for it.</p>
 <h2><span lang="es">Independencia</span><span lang="en">Independence</span></h2>
-<p lang="es">Esta es una página personal. No representa a ninguna universidad ni empresa, ni a AMD, GROMACS, Amber o Vina-GPU.</p><p lang="en">This is a personal page. It does not represent any university or company, nor AMD, GROMACS, Amber or Vina-GPU.</p>
+<p lang="es">Este trabajo es mío y lo hago a título personal. No hablo en nombre de la Universidad de Sucre ni del Politécnico Grancolombiano, que no lo respaldan ni me dan un peso para hacerlo. Tampoco represento a ninguna empresa, ni a AMD, GROMACS, Amber o Vina-GPU.</p><p lang="en">This work is my own and I do it in a personal capacity. I do not speak for Universidad de Sucre or Politécnico Grancolombiano, they do not endorse it, and they do not give me a single peso for it. I do not represent any company either, nor AMD, GROMACS, Amber or Vina-GPU.</p>
 <h2><span lang="es">Contacto</span><span lang="en">Contact</span></h2>
-<p><a href="mailto:bancanteroa@poligran.edu.co">bancanteroa@poligran.edu.co</a><br><a href="https://orcid.org/0009-0007-1744-562X" rel="me">ORCID 0009-0007-1744-562X</a><br><a href="https://github.com/bryancantero">github.com/bryancantero</a><br><a href="https://www.instagram.com/bryancantero_/">Instagram</a> · <a href="https://www.facebook.com/profile.php?id=61597249979306">Facebook</a></p>
+<p><a href="mailto:bcantero.bio@gmail.com">bcantero.bio@gmail.com</a><br><a href="https://orcid.org/0009-0007-1744-562X" rel="me">ORCID 0009-0007-1744-562X</a><br><a href="https://github.com/bryancantero">github.com/bryancantero</a><br><a href="https://www.instagram.com/bryancantero_/">Instagram</a> · <a href="https://www.facebook.com/goduniverse.ciencia">Facebook</a> · <a href="https://x.com/GodUniverseCO">X</a> · <a href="https://bsky.app/profile/goduniverseco.bsky.social">Bluesky</a> · <a href="https://www.linkedin.com/in/bryancantero">LinkedIn</a></p>
 </div></section>
 </main>
 
-<footer><div class="in"><div class="redes"><a id="correo" href="mailto:bancanteroa@poligran.edu.co"><span lang="es">Correo</span><span lang="en">Email</span></a><a href="https://www.instagram.com/bryancantero_/" rel="me">Instagram</a><a href="https://www.facebook.com/profile.php?id=61597249979306" rel="me">Facebook</a><a href="https://github.com/bryancantero" rel="me">GitHub</a></div>
+<footer><div class="in"><div class="redes"><a id="correo" href="mailto:bcantero.bio@gmail.com"><span lang="es">Correo</span><span lang="en">Email</span></a><a href="https://www.instagram.com/bryancantero_/" rel="me">Instagram</a><a href="https://www.facebook.com/goduniverse.ciencia" rel="me">Facebook</a><a href="https://x.com/GodUniverseCO" rel="me">X</a><a href="https://bsky.app/profile/goduniverseco.bsky.social" rel="me">Bluesky</a><a href="https://www.linkedin.com/in/bryancantero" rel="me">LinkedIn</a><a href="https://github.com/bryancantero" rel="me">GitHub</a></div>
 <p id="aviso" role="status"></p>
 <p>© 2026 · <span lang="es">Textos y figuras: </span><span lang="en">Texts and figures: </span><a href="https://creativecommons.org/licenses/by/4.0/" rel="license">CC BY 4.0</a></p></div></footer>
 
