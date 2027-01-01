@@ -1,0 +1,22 @@
+magnitud,sistema_o_distancia,sin_relatividad,con_relatividad_X2C,experimento,unidad
+ionizacion CCSD(T),Zn,9.0552,9.2453,9.3942,eV
+ionizacion CCSD(T),Cd,8.2951,8.7918,8.9938,eV
+ionizacion CCSD(T),Hg,8.3010,10.2551,10.4375,eV
+Hg-Hg CCSD(T) con counterpoise,3.2 A,461,157,,cm-1
+Hg-Hg CCSD(T) con counterpoise,3.5 A,-135,-215,,cm-1
+Hg-Hg CCSD(T) con counterpoise,3.8 A,-304,-297,,cm-1
+Hg-Hg CCSD(T) con counterpoise,4.0 A,-325,-287,,cm-1
+Hg-Hg CCSD(T) con counterpoise,4.1 A,-322,-275,,cm-1
+Hg-Hg CCSD(T) con counterpoise,4.5 A,-273,-206,,cm-1
+Hg-Hg CCSD(T) con counterpoise,5.0 A,-193,-128,,cm-1
+Hg-Hg CCSD(T) con counterpoise,6.0 A,-80,-45,,cm-1
+Hg-Hg Hartree-Fock,3.2 A,2751,1855,,cm-1
+Hg-Hg Hartree-Fock,3.5 A,1443,947,,cm-1
+Hg-Hg Hartree-Fock,3.8 A,796,493,,cm-1
+Hg-Hg Hartree-Fock,4.0 A,547,320,,cm-1
+Hg-Hg Hartree-Fock,4.1 A,455,258,,cm-1
+Hg-Hg Hartree-Fock,4.5 A,220,108,,cm-1
+Hg-Hg Hartree-Fock,5.0 A,88,35,,cm-1
+Hg-Hg Hartree-Fock,6.0 A,12,3,,cm-1
+minimo Hg-Hg distancia,,4.01,3.83,3.69,A
+minimo Hg-Hg energia,,-325,-297,-380,cm-1
