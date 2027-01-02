@@ -68,7 +68,8 @@ aside{font-size:15px;line-height:1.5}aside section{border-top:1px solid var(--li
 .bars u{height:22px;background:var(--line);text-decoration:none;display:block}.bars u s{display:block;height:100%;background:var(--ok);text-decoration:none}.bars .x s{background:var(--bad)}.bars b{font-variant-numeric:tabular-nums}
 pre{overflow-x:auto;background:var(--k);color:#fff3b8;padding:18px;margin:0 0 1.2em;line-height:1.6}
 .lic{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px;margin-block:28px 44px}.lic div{border-top:6px solid var(--y);padding-top:14px}.lic p{font-size:16px;margin:8px 0 0}
-.cp{display:flex;flex-wrap:wrap;gap:0 20px}.cp button{min-height:44px;font:500 15px "Schibsted Grotesk",sans-serif;color:inherit;background:none;border:0;padding:0;cursor:pointer;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}.cp button:hover{text-decoration-thickness:3px}.cp [role=status]{flex-basis:100%;font-size:15px}.cita p,#citas p{overflow-wrap:anywhere}#citas>div{padding-block:14px 6px}#citas p{margin:0}
+.cp{display:flex;flex-wrap:wrap;gap:0 20px}.cp button{min-height:44px;font:500 15px "Schibsted Grotesk",sans-serif;color:inherit;background:none;border:0;padding:0;cursor:pointer;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}.cp button:hover{text-decoration-thickness:3px}.cp [role=status]{flex-basis:100%;font-size:15px}.cita p,#citas p{overflow-wrap:anywhere}
+.conc{font-size:.88em;color:var(--soft,#5a574a);margin-top:.4em}#citas>div{padding-block:14px 6px}#citas p{margin:0}
 #licencia h1,#acerca h1{margin-bottom:20px}#licencia h2,#acerca h2{margin:32px 0 12px}
 footer{background:var(--k);color:#f4f1e4;font-size:15px;text-align:center}footer .in{padding-block:40px 32px}footer p{margin:0 auto}#aviso{color:var(--y);margin-bottom:10px}#aviso:empty{display:none}footer .redes{display:flex;flex-wrap:wrap;justify-content:center;gap:0 24px;margin:0 0 10px;font-size:17px}footer .redes a{min-height:44px;display:inline-flex;align-items:center}
 @media(max-width:860px){.art{grid-template-columns:minmax(0,1fr)}.row{grid-template-columns:minmax(0,1fr)}.lic{grid-template-columns:minmax(0,1fr)}}
@@ -1393,13 +1394,16 @@ $('.note').forEach(n=>n.innerHTML='<h3><span lang="es">Licencia y ayuda de IA</s
 const DOI={atomicas:'10.5281/zenodo.25811268',amber:'10.5281/zenodo.25811389',vina:'10.5281/zenodo.25887103',pme:'10.5281/zenodo.25811629',mercurio:'',plantas:'10.5281/zenodo.25887041'}
 // Tipo, versión y año de cada artículo. Al publicar una versión nueva en Zenodo, cambiar aquí y el DOI de arriba.
 ,TIPO={plantas:['Revisión de literatura','Literature review']}
+
+// DOI de concepto: el que siempre lleva a la última versión. Solo se muestra donde hay más de una.
+,CONC={vina:'10.5281/zenodo.25811501'}
 ,VER={atomicas:['1.0','2026','dec'],amber:['1.0','2026','dec'],vina:['1.1','2027','jan'],pme:['1.0','2026','dec'],mercurio:['1.0','2027','jan'],plantas:['1.0','2026','dec']},WEB='https://bryancantero.github.io/#',
 tit=(id,l)=>document.querySelector(`#${id} h1 [lang=${l}]`).textContent,
 enl=id=>DOI[id]?'https://doi.org/'+DOI[id]:WEB+id,
 tipo=(id,l)=>(TIPO[id]||['Reporte técnico','Technical report'])[l==='es'?0:1],
 cita=(id,l)=>`Cantero, B. (${VER[id][1]}). ${tit(id,l)} [${tipo(id,l)}, ${l==='es'?'versión':'version'} ${VER[id][0]}].${DOI[id]?' Zenodo.':''} ${enl(id)}`,
 bib=(id,l)=>`@misc{cantero${VER[id][1]}${id},\n  author       = {Cantero, Bryan},\n  title        = {{${tit(id,l)}}},\n  year         = {${VER[id][1]}},\n  month        = ${VER[id][2]},\n  howpublished = {${tipo(id,l)}},\n  version      = {${VER[id][0]}},\n${DOI[id]?`  publisher    = {Zenodo},\n  doi          = {${DOI[id]}},\n`:''}  url          = {${enl(id)}}\n}`,
-citaHTML=id=>['es','en'].map(l=>`<p lang="${l}">${cita(id,l).replace(/https:\S+$/,u=>`<a href="${u}">${u}</a>`)}</p>`).join('')+`<div class="cp" data-id="${id}"><button type="button" data-c="cita"><span lang="es">Copiar la cita</span><span lang="en">Copy citation</span></button><button type="button" data-c="bib"><span lang="es">Copiar BibTeX</span><span lang="en">Copy BibTeX</span></button><span role="status"></span></div>`;
+citaHTML=id=>['es','en'].map(l=>`<p lang="${l}">${cita(id,l).replace(/https:\S+$/,u=>`<a href="${u}">${u}</a>`)}</p>`).join('')+(CONC[id]?['es','en'].map(l=>`<p class="conc" lang="${l}">${l==='es'?'Para citar siempre la última versión':'To always cite the latest version'}: <a href="https://doi.org/${CONC[id]}">https://doi.org/${CONC[id]}</a></p>`).join(''):'')+`<div class="cp" data-id="${id}"><button type="button" data-c="cita"><span lang="es">Copiar la cita</span><span lang="en">Copy citation</span></button><button type="button" data-c="bib"><span lang="es">Copiar BibTeX</span><span lang="en">Copy BibTeX</span></button><span role="status"></span></div>`;
 $('.cita').forEach(c=>c.innerHTML='<h3><span lang="es">Cómo citar</span><span lang="en">How to cite</span></h3>'+citaHTML(c.closest('.view').id));
 document.getElementById('citas').innerHTML=Object.keys(DOI).map(id=>`<div>${citaHTML(id)}</div>`).join('');
 document.addEventListener('click',async e=>{const b=e.target.closest('.cp button');if(!b)return;const c=b.parentNode,a=c.lastChild,l=root.dataset.l,t=(b.dataset.c==='bib'?bib:cita)(c.dataset.id,l);let ok=true;try{await navigator.clipboard.writeText(t)}catch{ok=false}
