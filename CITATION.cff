@@ -52,3 +52,12 @@ references:
     version: "1.0"
     doi: "10.5281/zenodo.25811629"
     url: "https://bryancantero.github.io/#pme"
+  - type: report
+    title: "Pride of my land (computational): eighteen ingredients of the Colombian Caribbean kitchen"
+    authors:
+      - family-names: Cantero
+        given-names: Bryan
+        orcid: "https://orcid.org/0009-0007-1744-562X"
+    year: 2026
+    version: "1.0"
+    url: "https://bryancantero.github.io/#plantas"
